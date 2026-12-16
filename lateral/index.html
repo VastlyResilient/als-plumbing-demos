@@ -1,0 +1,1139 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Al's Plumbing · Family plumbers in Shelton, Connecticut since 1951</title>
+<meta name="description" content="Family plumbers and remodelers in Shelton, Connecticut since 1951. Call or text any hour: (203) 298-3856.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=sentient@300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Inter+Tight:wght@400..600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/kitchen-02-wide.webp">
+<style>
+/* Lateral (framer33-lateral) measured system, re-skinned for Al's Plumbing.
+   Serif: Sentient 300 (Fontshare). Sans: Inter Tight stands in for BDO Grotesk (no open hosted copy). Labels: Geist Mono. */
+:root{
+  --ink:#080808; --type:#141414; --black:#030303; --paper:#f9f9f9; --stone:#e5e5e3; --muted:#636363; --mono:#969290; --mono-dark:#bbb8b7;
+  --red:#bb0105;
+  --rule-light:#e6e3e3; --rule-dark:rgba(230,227,227,.16); --rule-hero:rgba(230,227,227,.25);
+  --serif:"Sentient","Times New Roman",serif; --sans:"Inter Tight","Helvetica Neue",Arial,sans-serif; --monof:"Geist Mono",ui-monospace,monospace;
+  --gut:40px; --inset:32px; --hdr:71px;
+  --ease-tab:cubic-bezier(.12,.23,.17,.99);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--black);-webkit-text-size-adjust:100%}
+body{background:var(--black);color:#fff;font-family:var(--sans);font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 var(--gut)}
+.rule{border-left:1px solid var(--rule-dark);padding-left:var(--inset)}
+.light .rule{border-left-color:var(--rule-light)}
+/* ---------- type (measured) ---------- */
+.h1{font-family:var(--serif);font-weight:300;font-size:62px;line-height:1.15;letter-spacing:-.05em}
+.h2{font-family:var(--serif);font-weight:300;font-size:52px;line-height:1.25;letter-spacing:-.05em}
+.h3{font-family:var(--serif);font-weight:300;font-size:32px;line-height:1.2;letter-spacing:-.05em}
+.h4{font-family:var(--serif);font-weight:300;font-size:24px;line-height:1.3;letter-spacing:-.04em}
+.body{font-size:16px;line-height:1.4;letter-spacing:-.01em}
+.small{font-size:14px;line-height:1.3;letter-spacing:-.01em}
+.mono{font-family:var(--monof);font-size:11px;line-height:1.5;letter-spacing:.05em;text-transform:uppercase}
+.tag{display:inline-flex;align-items:center;gap:8px;color:var(--mono)}
+.tag i{width:6px;height:6px;background:var(--mono);display:block}
+.dark .tag{color:var(--mono-dark)}
+.tag.red i{background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:39px;padding:10px 20px 9px;border-radius:45px;font-size:14px;line-height:19.6px;letter-spacing:-.01em;font-weight:500;white-space:nowrap;overflow:hidden;position:relative;isolation:isolate;transition:transform .18s cubic-bezier(.44,0,.11,1)}
+.btn span{display:block;transition:transform .45s cubic-bezier(.44,0,.11,1)}
+.btn span::after{content:attr(data-t);position:absolute;left:0;right:0;top:100%;text-align:center}
+/* colour sweep (hover) + press response */
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--sw,rgba(0,0,0,.2));transform:scaleX(0);transform-origin:100% 50%;transition:transform .55s cubic-bezier(.44,0,.11,1)}
+@media (hover:hover){ .btn:hover span{transform:translateY(-100%)} .btn:hover::before{transform:scaleX(1);transform-origin:0 50%} }
+.btn:active{transform:scale(.97)}
+.btn .ml{display:none}
+.btn.call{background:rgba(187,1,5,.88);color:#fff;--sw:#8a0003}
+.btn.book{background:rgba(255,255,255,.88);color:var(--ink);--sw:#e5e5e3}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28)}
+/* ---------- header: Lateral layout, frosted material ---------- */
+#hdr{position:fixed;top:0;left:0;right:0;z-index:60}
+#hdr .bar{height:var(--hdr);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);color:#fff;
+  background:rgba(22,14,8,.18);-webkit-backdrop-filter:blur(10px) saturate(1.1);backdrop-filter:blur(10px) saturate(1.1);border-bottom:1px solid rgba(255,255,255,.16);
+  transition:background-color .5s ease,color .5s ease,border-color .5s ease}
+#hdr[data-v=dark] .bar{background:rgba(3,3,3,.55);border-bottom-color:rgba(255,255,255,.1)}
+#hdr[data-v=light] .bar{background:rgba(249,249,249,.62);color:var(--ink);border-bottom-color:rgba(8,8,8,.1)}
+#hdr .logo{display:block;height:32px;position:relative;width:115px;flex:none}
+#hdr .logo img{position:absolute;left:0;top:0;height:32px;width:auto;transition:opacity .4s}
+#hdr .logo .lc{opacity:0}
+#hdr[data-v=light] .logo .lc{opacity:1} #hdr[data-v=light] .logo .lw{opacity:0}
+#hdr nav{position:absolute;left:50%;transform:translateX(-50%);display:flex}
+#hdr nav a{padding:12px 16px;border-radius:10px;font-size:14px;line-height:15.4px;letter-spacing:-.01em;font-weight:500;transition:opacity .3s}
+#hdr nav a:hover{opacity:.6}
+#hdr .right{display:flex;align-items:center;gap:8px}
+#hdr[data-v=light] .btn.book{background:rgba(3,3,3,.88);color:#fff;--sw:#2c2c2c}
+#hdr .burger{display:none;width:36px;height:36px;position:relative;flex:none}
+#hdr .burger i{position:absolute;left:8px;right:8px;height:1.5px;background:currentColor;transition:transform .35s,top .35s}
+#hdr .burger i:nth-child(1){top:13px}#hdr .burger i:nth-child(2){top:21px}
+#hdr.open .burger i:nth-child(1){top:17px;transform:rotate(45deg)}#hdr.open .burger i:nth-child(2){top:17px;transform:rotate(-45deg)}
+#menu{position:fixed;inset:0;background:var(--black);z-index:55;padding:96px 16px 0;opacity:0;pointer-events:none;transition:opacity .35s;visibility:hidden}
+#menu.open{opacity:1;pointer-events:auto;visibility:visible}
+#menu a.mi{display:block;border-top:1px solid rgba(255,255,255,.1);padding:14px 0;font-size:20px;font-weight:500;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+#menu a.mi:last-of-type{border-bottom:1px solid rgba(255,255,255,.1)}
+#menu.open a.mi{opacity:1;transform:none}
+#menu .meta{margin-top:24px;color:rgba(255,255,255,.6)}
+/* ---------- hero ---------- */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;flex-direction:column}
+.hero .bgwrap{position:absolute;inset:0;overflow:hidden}
+.hero .par{position:absolute;inset:-2% 0 -14%;will-change:transform;transform-origin:50% 40%}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;filter:brightness(1.12) saturate(1.04)}
+/* soft feathered warm grade (no blue / grey): deep walnut brown from the left, fading out by 66% */
+.hero .grad{position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,15,7,.8) 0%,rgba(26,15,7,.62) 32%,rgba(26,15,7,.22) 52%,rgba(26,15,7,0) 64%)}
+.hero .grad2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,15,7,.22) 0%,rgba(26,15,7,0) 18%,rgba(26,15,7,0) 76%,rgba(26,15,7,.38) 100%)}
+.hero .hmain{position:relative;z-index:2;flex:1;display:flex;align-items:center;padding-top:var(--hdr)}
+.hero .txt{width:100%;border-left:1px solid var(--rule-hero);padding-left:var(--inset);display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.hero .kick{color:rgba(255,255,255,.82)}
+.hero h1{max-width:780px;text-shadow:0 1px 28px rgba(20,10,4,.45)}
+.hero h1>span{display:block}
+.hero h1 .dim{color:rgba(255,255,255,.6)}
+.hero .desc{max-width:420px;opacity:.9}
+.hero .rating{display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.3;font-weight:500;letter-spacing:-.01em;margin-top:6px}
+.hero .rating .st{color:var(--red);letter-spacing:2px;font-size:15px;text-shadow:0 0 1px rgba(255,255,255,.35)}
+.hero .rating .sep{opacity:.5}
+.hrow{position:relative;z-index:2;padding-bottom:28px}
+.hrow ul{list-style:none;display:flex;gap:12px 64px;flex-wrap:wrap;padding-left:calc(var(--inset) + 1px);color:rgba(255,255,255,.86)}
+/* ---------- shared section bits ---------- */
+.light{background:var(--paper);color:var(--ink)}
+.sec{padding:112px 0}
+.head{display:flex;flex-direction:column;align-items:flex-start;gap:32px}
+.head .h2{max-width:740px}
+.head .lead{max-width:480px;color:var(--muted)}
+.dark .head .lead{color:rgba(255,255,255,.6)}
+.head.center{align-items:center;text-align:center}
+.head.center .h2{max-width:600px}
+.fade{opacity:0}
+/* ---------- timed stacked reveals (masked line rise, Lateral springs) ----------
+   A group (.rvx) plays when it crosses the trigger, stays, rewinds once it is back below the screen.
+   Hidden state lives in CSS and applies only while the group lacks .on; the play is WAAPI with fill:backwards. */
+.ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.li{display:block;color:inherit!important}
+.mk{overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.js:not(.rvready) .rvx [data-u]{opacity:0}
+.js .rvx:not(.on) .li{transform:translateY(112%)}
+.js .rvx:not(.on) [data-u=r]{opacity:0}
+.js .rvx:not(.on) [data-u=c]{clip-path:inset(100% 0 0 0 round 4px)}
+.js .rvx:not(.on) .step .n{opacity:.18}
+.js .rvx:not(.on) .step .tr b{transform:scaleX(0)}
+.js .tc:not(.lit) .st i{opacity:.22}
+.st i{font-style:normal;display:inline-block}
+/* ---------- intro + set figures (round 3: no count-ups; each figure is set type, revealed by a timed wipe, a hairline draws under it) ---------- */
+.intro .rule{padding-top:32px;display:flex;flex-direction:column;gap:96px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.metric{padding:8px 24px 0;display:flex;flex-direction:column;gap:0;border-left:1px solid var(--rule-light)}
+.metric:first-child{padding-left:0;border-left:0}
+.metric .ix{color:var(--mono);margin-bottom:26px}
+.metric .num{display:block;font-family:var(--serif);font-weight:300;font-size:96px;line-height:1;letter-spacing:-.05em;color:var(--ink);white-space:nowrap;padding:0 .04em .06em 0}
+.metric .num sup{font-size:.36em;letter-spacing:-.02em;vertical-align:top;position:relative;top:.16em;margin-left:3px}
+.metric .num em{font-style:normal;color:var(--red);margin:0 .06em;font-size:.82em;position:relative;top:-.04em}
+.metric .num small{font-size:.3em;letter-spacing:-.03em;color:var(--muted);margin-left:.22em;vertical-align:baseline}
+.metric .hl{display:block;height:1px;background:var(--ink);opacity:.85;transform-origin:0 50%;margin:22px 0 16px}
+.metric .lab{color:var(--muted)}
+.js .rvx:not(.on) [data-u=w]{clip-path:inset(-10% 100% -10% 0)}
+.js .rvx:not(.on) [data-u=h]{transform:scaleX(0)}
+/* ---------- featured work: sticky scroll-spy ---------- */
+.work{padding:112px 0 134px}
+.work .rule{display:flex;flex-direction:column;gap:96px}
+.feat{display:flex;gap:60px;align-items:flex-start}
+.side{position:sticky;top:100px;width:min(438px,33%);flex:none;display:flex;flex-direction:column;gap:10px;z-index:5}
+.side a{display:flex;gap:14px;padding:8px 0 12px;cursor:pointer;position:relative}
+.side .pg{position:absolute;left:28px;bottom:0;width:300px;max-width:calc(100% - 28px);height:1px;background:rgba(255,255,255,.12);overflow:hidden}
+.side .pg b{position:absolute;inset:0;background:rgba(255,255,255,.62);transform:scaleX(0);transform-origin:0 50%}
+.side .n{color:rgba(255,255,255,.6);opacity:.35;transition:opacity .5s;width:14px;flex:none;padding-top:3px}
+.side .t{font-size:17px;line-height:1.3;letter-spacing:-.02em;font-weight:550;opacity:.35;transition:opacity .5s;white-space:nowrap}
+.side .s{width:300px;max-width:100%;color:rgba(255,255,255,.6);font-size:14px;line-height:1.3;letter-spacing:-.01em;height:0;overflow:hidden;opacity:0;transform:translateY(10px);transition:height .35s var(--ease-tab),opacity 0s,transform .35s var(--ease-tab),margin .35s var(--ease-tab)}
+.side a.on .s{transition:height .6s var(--ease-tab),opacity 1s var(--ease-tab) .1s,transform 1s var(--ease-tab) .1s,margin .6s var(--ease-tab)}
+.side a.on .n,.side a.on .t{opacity:.9}
+.side a.on .s{opacity:1;transform:none;margin-top:11px}
+.cards{flex:1;min-width:0;max-width:830px;display:flex;flex-direction:column;gap:120px}
+.card{scroll-margin-top:100px}
+.card .img{width:100%;height:467px;border-radius:4px;overflow:hidden;background:#1a1410}
+.card .img img{width:100%;height:100%;object-fit:cover;transform-origin:50% 60%}
+.card .cnt{padding:32px 0 24px;display:flex;flex-direction:column;gap:48px}
+.card .tw{max-width:642px;display:flex;flex-direction:column;gap:14px}
+.card .tw .mono{color:var(--mono-dark)}
+.card .tw p.body{color:rgba(255,255,255,.6)}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mcard{display:flex;gap:31px;padding:0 20px 10px;border-left:1px solid rgba(255,255,255,.1)}
+.mcard .k{color:var(--mono)}
+.mcard .v{font-family:var(--serif);font-weight:300;font-size:64px;line-height:1;letter-spacing:-.05em}
+.mcard .l{color:rgba(255,255,255,.6);margin-top:32px}
+.w{display:inline-block;opacity:.001}
+.quote{background:var(--stone);color:var(--ink);border-radius:4px;padding:40px;display:flex;justify-content:space-between;gap:32px;min-height:300px}
+.quote .q{flex:1;max-width:490px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.quote .q .mono{color:var(--muted)}
+.quote blockquote{max-width:440px;font-family:var(--serif);font-weight:300;font-size:19px;line-height:1.2;letter-spacing:-.04em}
+.quote .who{border-left:1px solid #cfccca;padding-left:18px;font-size:12px;line-height:18px;color:var(--muted)}
+.quote .who b{font-weight:500;color:var(--ink)}
+.quote .ph{width:220px;height:220px;border-radius:4px;object-fit:cover;object-position:50% 40%;flex:none}
+/* ---------- services: 4 tabs ---------- */
+.solutions .rule{display:flex;flex-direction:column;gap:96px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0 24px;margin:18px 0 36px}
+.tab{cursor:pointer;padding-bottom:12px;position:relative;font-size:15px;line-height:21px;letter-spacing:-.01em;font-weight:500;color:var(--muted);transition:color .4s;text-align:left}
+.tab.on{color:var(--black)}
+.tab .bar{position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(0,0,0,.1);overflow:hidden}
+.tab .bar i{position:absolute;inset:0;background:var(--muted);transform:scaleX(0);transform-origin:0 50%}
+.panels{display:grid}
+.panel{grid-area:1/1;background:var(--stone);border-radius:4px;padding:12px;min-height:486px;display:flex;gap:12px;visibility:hidden}
+.panel.on{visibility:visible}
+.panel .pl{flex:1;display:flex;flex-direction:column;justify-content:center;gap:28px;padding:24px}
+.panel .sv{display:flex;flex-direction:column;gap:18px;max-width:445px}
+.panel .sv div{display:flex;flex-direction:column;gap:4px;text-wrap:balance}
+.panel .sv b{font-size:16px;line-height:1.3;font-weight:550;letter-spacing:-.015em;color:var(--ink)}
+.panel .sv span{color:var(--muted)}
+.panel .pr{width:min(632px,48%);flex:none;border-radius:4px;overflow:hidden;position:relative;background:#14100c;color:#fff}
+.panel .pr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel .pr img.under{z-index:0}
+.panel .pr img.top{z-index:1}
+.panel .pr .sh{z-index:2}
+.panel .pr .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,11,6,.62) 0%,rgba(18,11,6,0) 38%)}
+.panel .pr .cap{position:absolute;left:32px;bottom:28px;right:32px;z-index:3;border-left:1px solid rgba(255,255,255,.35);padding-left:16px;color:rgba(255,255,255,.88)}
+/* ---------- customers ---------- */
+.cust .rule{display:flex;flex-direction:column;gap:96px}
+@media (min-width:810px){.sec.cust{padding-top:116px}}
+/* round 3: a swipe deck. One whole review on screen; the others stacked behind it with a small offset (no sideways track, nothing cut at the edge).
+   Swipe / drag the top card or tap the arrows: it goes to the back, the next rises to the front and its stars fill. Only transform and opacity move. */
+.rvw{display:flex;flex-direction:column;gap:28px;align-items:center}
+.deck{position:relative;display:grid;width:100%;max-width:880px;margin-top:30px;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none;outline:none}
+.deck.drag{cursor:grabbing}
+.deck.drag .tc .tx,.deck.drag .tc .pc{transition:none}
+.deck:focus-visible{box-shadow:0 0 0 1px rgba(255,255,255,.4)}
+.tc{grid-area:1/1;position:relative;min-height:440px;border-radius:4px;overflow:hidden;background:#1c140d;transform-origin:50% 0;will-change:transform;box-shadow:0 -1px 0 rgba(255,255,255,.08),0 18px 40px -18px rgba(0,0,0,.6)}
+.tc .phw{position:absolute;top:0;right:0;bottom:0;width:58%}
+.tc img.ph{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.tc .fd{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#1c140d 0%,#1c140d 41%,rgba(28,20,13,.88) 49%,rgba(28,20,13,.42) 64%,rgba(28,20,13,.08) 84%,rgba(28,20,13,0) 100%)}
+.tc .tx{position:relative;z-index:1;width:57%;min-height:100%;padding:40px 0 38px 44px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;transition:opacity .22s ease}
+.tc .lg{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.tc .lg .st{color:var(--red);letter-spacing:2px;font-size:14px}
+.tc .lg .mono{color:rgba(255,255,255,.7)}
+.tc .qt{font-family:var(--serif);font-weight:300;font-size:26px;line-height:1.22;letter-spacing:-.04em;color:#fff}
+.tc .au{border-left:1px solid rgba(255,255,255,.4);padding-left:18px;font-size:12px;line-height:18px}
+.tc .au b{font-weight:500;font-size:14px;display:block}
+.tc .au .mono{color:rgba(255,255,255,.65);display:block}
+.tc .pc{position:absolute;right:16px;bottom:14px;z-index:1;color:rgba(255,255,255,.72);font-size:9.5px;text-align:right;text-shadow:0 1px 6px rgba(0,0,0,.6);transition:opacity .22s ease}
+.tc:not(.top) .tx,.tc:not(.top) .pc{opacity:0}
+.rnav{display:flex;align-items:center;gap:10px}
+.rnav button{width:39px;height:39px;border-radius:45px;border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;transition:border-color .3s,opacity .3s,transform .18s}
+.rnav button:active{transform:scale(.94)}
+@media (hover:hover){.rnav button:hover{border-color:rgba(255,255,255,.6)}}
+.rnav button[disabled]{opacity:.3;cursor:default}
+.rnav svg{width:18px;height:18px;fill:#fff}
+.rnav .rc{margin-left:10px;color:rgba(255,255,255,.6)}
+.rnav .hint{margin-left:18px;color:rgba(255,255,255,.45)}
+.revbar{display:flex;justify-content:center;gap:10px 28px;flex-wrap:wrap;color:rgba(255,255,255,.6)}
+/* ---------- INSIDE THE WORK: pinned repipe stage (sidebar language: numbered list on the hairline, photo as the large card) ---------- */
+.stage{position:relative;height:790vh;height:790svh;background:#0d0a07}
+.stage .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0d0a07}
+.stage .cam{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.stage .cam img{width:100%;height:100%;display:block;max-width:none}
+.stage .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(14,9,5,.9) 0%,rgba(14,9,5,.8) 27%,rgba(14,9,5,.42) 41%,rgba(14,9,5,0) 55%)}
+.stage .ov{position:absolute;inset:0;pointer-events:none}
+.stage .dot{position:absolute;left:0;top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;background:var(--red);box-shadow:0 0 0 1.5px #fff,0 1px 8px rgba(0,0,0,.5);opacity:0;transition:opacity .5s}
+.stage .dot::after{content:"";position:absolute;inset:-8px;border:1px solid rgba(255,255,255,.9);opacity:0;transition:opacity .5s}
+.stage .dot.on{opacity:.75}
+.stage .dot.cur{opacity:1}
+.stage .dot.cur::after{opacity:1}
+.stage .ldr{position:absolute;left:0;top:0;width:100px;height:1px;transform-origin:0 50%;opacity:0;transition:opacity .35s}
+.stage .ldr.show{opacity:1}
+.stage .ldr i{display:block;height:1px;background:rgba(255,255,255,.9);box-shadow:0 0 6px rgba(0,0,0,.35)}
+.stage .sl{position:absolute;inset:0;pointer-events:none}
+.stage .sl .wrap{height:100%;display:flex;align-items:center;padding-top:var(--hdr)}
+.stage .sl .rule{width:430px;border-left-color:var(--rule-hero);display:flex;flex-direction:column;gap:30px}
+.stage .stg-head{display:flex;flex-direction:column;gap:18px;align-items:flex-start;transition:opacity .45s}
+.stage .stg-head .tag{color:rgba(255,255,255,.75)}
+.stage h2{font-size:40px;line-height:1.15}
+.stage .cap{display:none}
+.stage .pts{list-style:none;display:flex;flex-direction:column;gap:16px}
+.stage .pt{display:flex;flex-direction:column;gap:6px;transition:opacity .6s}
+.stage .pt.past{opacity:.55}
+.stage .pn{display:flex;gap:14px;align-items:baseline}
+.stage .pn .mono{color:rgba(255,255,255,.6);width:14px;flex:none}
+.stage .pn b{font-size:17px;line-height:1.3;letter-spacing:-.02em;font-weight:550}
+.stage .ps{padding-left:28px;color:rgba(255,255,255,.74);max-width:400px}
+.js .stage .pend:not(.on){border-top-color:transparent}
+.stage .dot.hid{opacity:0!important}
+.stage .pend{transition:border-color .6s;font-family:var(--serif);font-weight:300;font-size:22px;line-height:1.25;letter-spacing:-.035em;color:#fff;max-width:400px;border-top:1px solid rgba(255,255,255,.16);padding-top:18px}
+@media (min-width:810px) and (max-height:780px){ .stage .sl .rule{gap:20px} .stage h2{font-size:34px} .stage .pts{gap:10px} .stage .ps{font-size:13px} .stage .pend{font-size:19px;padding-top:12px} }
+/* ---------- how it works + what it costs ---------- */
+.how .rule{display:flex;flex-direction:column;gap:96px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.step{padding:28px 24px 8px;border-left:1px solid var(--rule-light);display:flex;flex-direction:column;gap:14px;position:relative}
+.step .tr{position:absolute;left:0;right:0;top:0;height:1px;background:var(--rule-light);overflow:hidden}
+.step .tr b{position:absolute;inset:0;background:var(--ink);transform-origin:0 50%}
+.step:last-child .tr b{background:var(--red)}
+.step:first-child{padding-left:0;border-left:0}
+.step .n{font-family:var(--serif);font-weight:300;font-size:48px;line-height:1;letter-spacing:-.04em;color:var(--ink)}
+.step .n.red{color:var(--red)}
+.step h3{font-size:17px;line-height:1.3;letter-spacing:-.02em;font-weight:550;margin-top:32px}
+.step p{color:var(--muted)}
+.cta{background:#191919;color:#fff;border-radius:4px;padding:12px;display:flex;gap:12px;min-height:445px;position:relative;overflow:hidden}
+.cta .cl{flex:1;padding:40px 40px 36px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;position:relative;z-index:1}
+.cta .cl .lines{display:flex;flex-direction:column;gap:0;max-width:520px}
+.cta .cl .lines p{padding:14px 0;border-top:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.82)}
+.cta .cl .lines p b{color:#fff;font-weight:500}
+.cta .cl .lic{color:rgba(255,255,255,.55)}
+.cta .cr{width:min(640px,48%);flex:none;border-radius:4px;overflow:hidden;position:relative}
+.cta .cr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* ---------- service area ---------- */
+.area .rule{display:flex;flex-direction:column;gap:64px}
+.towns{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);column-gap:24px}
+.towns li{padding:12px 0;border-top:1px solid rgba(230,227,227,.14);font-size:16px;line-height:1.3;letter-spacing:-.01em;color:rgba(255,255,255,.88)}
+.area .ask{color:rgba(255,255,255,.6)}
+.area .ask a{color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
+/* round 3: large real photos behind two lower sections, lightly frosted (a soft blur baked into the file), words on the photo's own fade (no card, no panel) */
+.has-bp{position:relative;overflow:hidden}
+.has-bp>.wrap{position:relative;z-index:1}
+.bp{position:absolute;left:0;right:0;top:0;pointer-events:none}
+.bp img{width:100%;height:100%;object-fit:cover}
+.bp .bf{position:absolute;inset:0}
+.how.has-bp{padding-top:clamp(260px,30vw,380px)}
+.how .bp{height:min(900px,100%)}
+.how .bp img{object-position:50% 35%}
+.how .bp .bf{background:linear-gradient(180deg,rgba(249,249,249,.1) 0%,rgba(249,249,249,.16) 22%,rgba(249,249,249,.62) 40%,rgba(249,249,249,.9) 56%,#f9f9f9 78%),linear-gradient(90deg,rgba(249,249,249,.55) 0%,rgba(249,249,249,.25) 34%,rgba(249,249,249,0) 62%)}
+.area.has-bp{padding-top:clamp(280px,30vw,400px)}
+.area .bp{bottom:0}
+.area .bp img{object-position:50% 40%}
+.area .bp .bf{background:linear-gradient(180deg,rgba(3,3,3,.18) 0%,rgba(3,3,3,.12) 18%,rgba(3,3,3,.55) 36%,rgba(3,3,3,.8) 52%,rgba(3,3,3,.86) 80%,rgba(3,3,3,.94) 100%),linear-gradient(90deg,rgba(8,5,3,.55) 0%,rgba(8,5,3,.25) 40%,rgba(8,5,3,0) 70%)}
+.area .towns li{border-top-color:rgba(230,227,227,.2)}
+/* ---------- FAQ ---------- */
+.faq .rule{display:grid;grid-template-columns:1fr 566px;gap:64px;align-items:start}
+.faq .head .lead{max-width:440px}
+.qa{border-bottom:1px solid var(--rule-light)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;text-align:left;font-size:15px;line-height:19.5px;letter-spacing:-.02em;font-weight:500;color:var(--ink)}
+.qa button svg{width:20px;height:20px;flex:none;fill:var(--ink);transition:transform .5s var(--ease-tab)}
+.qa.open button svg{transform:rotate(45deg)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease-tab)}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden;min-height:0}
+.qa .ans p{padding:0 40px 20px 0;color:var(--muted)}
+/* ---------- footer ---------- */
+footer{padding:64px 0 0;position:relative;overflow:hidden;background:var(--black)}
+footer .fr{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0 var(--gut) 24px;border-bottom:1px solid rgba(255,255,255,.1);margin:0 calc(-1*var(--gut))}
+footer .fr .mono{color:rgba(255,255,255,.6);transition:color .3s} footer .fr .mono:hover{color:#fff}
+footer .cols{display:grid;grid-template-columns:449px repeat(3,1fr);margin-top:56px;position:relative;z-index:1}
+footer .cols h6{font-size:12px;line-height:15.6px;color:rgba(255,255,255,.6);font-weight:500;margin-bottom:22px}
+footer .cols a,footer .cols span{display:block;font-size:14px;line-height:15.4px;font-weight:450;margin-bottom:16px}
+footer .cols span{color:rgba(255,255,255,.82)}
+footer .cols .lg img{height:34px;width:auto}
+footer .wordw{position:relative;height:clamp(90px,13vw,200px);margin-top:40px}
+footer .word{position:absolute;right:-.02em;bottom:-.2em;font-family:var(--serif);font-weight:300;font-size:clamp(56px,11.6vw,168px);line-height:1;letter-spacing:-.05em;white-space:nowrap;color:#fff;opacity:.16;
+  -webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 92%);mask-image:linear-gradient(180deg,#000 10%,transparent 92%)}
+footer .wrap{position:relative}
+footer .word .lt{display:inline-block;white-space:pre}
+.js footer .word:not(.on) .lt{opacity:0;transform:translateY(45%)}
+footer .credit{position:absolute;left:var(--gut);bottom:22px;font-size:12px;line-height:18px;display:flex;gap:18px;z-index:1}
+footer .credit span{color:rgba(255,255,255,.6)}
+/* ---------- tablet: sidebar becomes a sticky numbered strip ---------- */
+@media (max-width:1199px){
+  .feat{display:block}
+  .side{position:sticky;top:var(--hdr);width:auto;flex-direction:row;gap:22px;margin:0 0 28px;padding:12px 0;background:rgba(3,3,3,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1)}
+  .side a{padding:0;gap:8px;align-items:baseline}
+  .side .n{padding-top:0}
+  .side .t{max-width:0;overflow:hidden;opacity:0;transition:max-width .6s var(--ease-tab),opacity .5s}
+  .side a.on .t{max-width:240px;opacity:.9}
+  .side .s{display:none}
+  .cards{max-width:none}
+  .card{scroll-margin-top:130px}
+  .faq .rule{grid-template-columns:1fr}
+}
+/* ---------- phone (<810, Lateral breakpoint) ---------- */
+@media (max-width:809px){
+  :root{--gut:16px;--inset:24px;--hdr:60px}
+  #hdr nav{display:none}
+  #hdr .burger{display:block}
+  #hdr .btn .dl{display:none} #hdr .btn .ml{display:block}
+  #hdr .logo{height:28px;width:100px}
+  #hdr .logo img{height:28px}
+  #hdr .right{gap:6px}
+  #hdr .btn{height:36px;padding:9px 14px 8px;font-size:14px}
+  .hero{height:100svh;min-height:600px}
+  .hero .bg img{object-position:52% 38%}
+  .hero .grad{background:linear-gradient(0deg,rgba(26,15,7,.9) 0%,rgba(26,15,7,.78) 34%,rgba(26,15,7,.38) 58%,rgba(26,15,7,0) 76%)}
+  .hero .grad2{background:linear-gradient(180deg,rgba(26,15,7,.35) 0%,rgba(26,15,7,0) 18%)}
+  .hero .hmain{align-items:flex-end;padding-bottom:18px}
+  .hero .txt{padding-left:24px;gap:18px}
+  .hero h1{font-size:44px;line-height:1.1;letter-spacing:-.05em}
+  .hero .desc{line-height:1.3;font-size:15.5px}
+  .hrow ul{gap:6px 18px;padding-left:25px}
+  .rule{padding-left:24px;padding-right:0}
+  .sec{padding:72px 0}
+  .intro .rule{padding-top:24px;padding-bottom:8px;gap:48px}
+  .h2{font-size:36px;line-height:1.15}
+  .body{line-height:1.3}
+  .head{gap:24px}
+  .head .h2,.head.center .h2,.head .lead{max-width:100%}
+  .metrics{grid-template-columns:1fr;gap:0}
+  .metric{padding:0 0 34px;border-left:0}
+  .metric:last-child{padding-bottom:0}
+  .metric .ix{margin-bottom:12px}
+  .metric .num{font-size:76px}
+  .metric .hl{margin:14px 0 12px}
+  .work{padding:72px 0 80px}
+  .work .rule,.solutions .rule,.cust .rule,.how .rule{gap:48px}
+  .side{margin-left:-24px;padding-left:24px;margin-right:-16px;padding-right:16px;gap:16px}
+  .side .t{font-size:15px}
+  .cards{gap:72px}
+  .card .img{height:auto;aspect-ratio:16/9}
+  .card .cnt{gap:36px;padding-top:24px}
+  .h3{font-size:30px}
+  .mrow{grid-template-columns:1fr 1fr;gap:10px}
+  .mcard{padding:0 10px 6px 14px;gap:10px;flex-direction:column}
+  .mcard .v{font-size:40px;line-height:1.05}
+  .mcard .l{margin-top:12px}
+  .quote{flex-direction:column;gap:24px;padding:24px}
+  .quote .q{max-width:none}
+  .quote .ph{width:100%;height:auto;aspect-ratio:16/10}
+  .tabs{grid-template-columns:1fr 1fr;gap:14px 16px;margin:0 0 20px}
+  .panel{flex-direction:column;min-height:0}
+  .panel .pl{padding:16px 12px 8px;gap:18px;justify-content:flex-start}
+  .panel .sv{gap:14px}
+  .panel .sv b{font-size:15px}
+  .panel .pr{width:100%;aspect-ratio:16/9;order:-1}
+  .panel .pl{flex:none}
+  .panel .pr .cap{left:16px;bottom:14px;right:16px;padding-left:12px}
+  .h4{font-size:26px;line-height:1.2}
+  .deck{margin-top:26px}
+  .tc{min-height:0}
+  .tc .phw{left:0;width:auto;bottom:auto;height:220px}
+  .tc .fd{background:linear-gradient(180deg,rgba(28,20,13,0) 0px,rgba(28,20,13,.12) 70px,rgba(28,20,13,.78) 160px,#1c140d 214px)}
+  .tc .tx{width:100%;padding:156px 20px 22px;gap:18px}
+  .tc .qt{font-size:20px;line-height:1.22}
+  .tc .au{padding-left:14px}
+  .tc .pc{top:12px;bottom:auto;right:12px}
+  .rnav .hint{display:none}
+  /* stage on phones: the labels sit at the bottom on the photo's own fade */
+  .stage .shade{background:linear-gradient(0deg,rgba(14,9,5,.93) 0%,rgba(14,9,5,.88) 33%,rgba(14,9,5,.45) 46%,rgba(14,9,5,0) 58%)}
+  .stage .sl .wrap{align-items:flex-end;padding-top:0;padding-bottom:22px}
+  .stage .sl .rule{width:100%;gap:16px}
+  .stage .slot{position:relative;height:122px}
+  .stage .stg-head,.stage .cap{position:absolute;left:0;right:0;top:0}
+  .stage .stg-head{gap:14px}
+  .stage .pin.away .stg-head{opacity:0}
+  .stage h2{font-size:30px;line-height:1.12}
+  .stage .cap{display:flex;flex-direction:column;gap:8px}
+  .stage .cap .cnm{display:flex;gap:12px;align-items:baseline}
+  .stage .cap .cnm .mono{color:rgba(255,255,255,.6)}
+  .stage .cap .cnm b{font-family:var(--serif);font-weight:300;font-size:26px;line-height:1.15;letter-spacing:-.04em}
+  .stage .cap .cs{color:rgba(255,255,255,.8)}
+  .stage .cap.endl .cs{font-family:var(--serif);font-weight:300;font-size:22px;line-height:1.22;letter-spacing:-.035em;color:#fff}
+  /* round 3: on phones the reader never matches numbers. Only the current part keeps its marker, a line draws from it to its name and sentence;
+     earlier parts stay stacked as names, each with its own hairline rule (drawn when the part is reached) */
+  .stage .pn .mono,.stage .cap .cnm .mono{display:none}
+  .stage .dot.on:not(.cur){opacity:0}
+  .stage .pts{gap:6px}
+  .stage .pt{border-top:1px solid rgba(255,255,255,.22);padding-top:6px;transition:opacity .6s,border-color .6s}
+  .js .stage .pt:not(.on){border-top-color:transparent}
+  .stage .pn{gap:0}
+  .stage .pn b{font-size:15px}
+  .stage .ps,.stage .pend{display:none}
+  .steps{grid-template-columns:1fr 1fr;gap:32px 0}
+  .step{padding:24px 16px 8px}
+  .step:nth-child(3){padding-left:0;border-left:0}
+  .step .n{font-size:40px}
+  .step h3{margin-top:16px}
+  .cta{flex-direction:column;min-height:0}
+  .cta .cl{padding:20px 12px 12px;gap:28px}
+  .cta .cr{width:100%;aspect-ratio:4/3}
+  .towns{grid-template-columns:1fr 1fr}
+  .how.has-bp{padding-top:250px}
+  .how .bp{height:620px}
+  .how .bp .bf{background:linear-gradient(180deg,rgba(249,249,249,.08) 0%,rgba(249,249,249,.14) 28%,rgba(249,249,249,.66) 44%,rgba(249,249,249,.92) 60%,#f9f9f9 82%)}
+  .area.has-bp{padding-top:260px}
+  .area .bp .bf{background:linear-gradient(180deg,rgba(3,3,3,.16) 0%,rgba(3,3,3,.12) 16%,rgba(3,3,3,.6) 30%,rgba(3,3,3,.82) 44%,rgba(3,3,3,.86) 85%,rgba(3,3,3,.94) 100%)}
+  .faq .rule{gap:40px}
+  footer .fr{flex-direction:column;align-items:flex-start}
+  footer .cols{grid-template-columns:1fr 1fr;gap:32px 16px;margin-top:40px}
+  footer .cols .lg{grid-column:1/-1}
+  footer .wordw{height:78px;margin-top:16px}
+  footer .word{font-size:16vw;bottom:0;right:auto;left:0}
+  footer .credit{position:relative;bottom:auto;padding:0 0 22px;margin-top:14px}
+}
+@media (max-width:380px){ #hdr .btn{padding:9px 12px 8px} #hdr .logo{width:90px} #hdr .logo img{height:25px} }
+</style>
+</head>
+<body>
+<header id="hdr" data-v="hero">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Al's Plumbing, home"><img class="lw" src="../img/logo-white.png" alt="Al's Plumbing"><img class="lc" src="../img/logo-color.png" alt=""></a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <div class="right">
+      <a class="btn call" href="tel:+12032983856" data-cta="call"><span data-t="Call (203) 298-3856" class="dl">Call (203) 298-3856</span><span data-t="Call" class="ml">Call</span></a>
+      <a class="btn book" href="book/" data-cta="book"><span data-t="Book online">Book online</span></a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div id="menu" aria-hidden="true">
+  <a class="mi" href="#services">Services</a><a class="mi" href="#work">Work</a><a class="mi" href="#reviews">Reviews</a><a class="mi" href="#contact">Contact</a>
+  <p class="meta small">Open 24 hours · call or text (203) 298-3856</p>
+</div>
+
+<!-- HERO -->
+<section class="hero dark" id="top" data-hv="hero">
+  <div class="bgwrap"><div class="par" id="heroPar"><div class="bg" id="heroBg"><img src="../img/kitchen-02-wide.webp" alt="A kitchen Al's Plumbing remodeled: quartz counters, a steel hood and two windows onto green trees" fetchpriority="high"><div class="grad"></div><div class="grad2"></div></div></div></div>
+  <div class="wrap hmain">
+    <div class="txt rvx" data-rv data-d=".15" data-step=".3">
+      <span class="tag mono kick" data-u="m"><i style="background:var(--red)"></i>Plumbers &amp; remodelers · Shelton, Connecticut</span>
+      <h1 class="h1"><span data-u="l">Family plumbers since 1951.</span><span class="dim" data-u="l">Here day and night.</span></h1>
+      <p class="body desc" data-u="l">Burst pipe, cold boiler or no hot water this winter? Call or text any hour. A licensed plumber picks up, and every job carries a one-year labor warranty.</p>
+      <p class="rating" data-u="m"><span class="st" aria-hidden="true">★★★★★</span><span>4.7 on Google <span class="sep">·</span> 158 reviews</span></p>
+    </div>
+  </div>
+  <div class="hrow wrap rvx" data-rv data-d="1.55" data-step=".1"><ul class="mono"><li data-u="r">Burst pipes</li><li data-u="r">No heat</li><li data-u="r">No hot water</li><li data-u="r">Backups</li><li data-u="r">Remodels</li></ul></div>
+</section>
+
+<!-- INTRO (paper) + count-ups -->
+<section class="light intro sec" data-hv="light">
+  <div class="wrap"><div class="rule">
+    <div class="head rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>One family, one promise</span>
+      <h2 class="h2" data-u="l">Same name on the truck, same promise: done right, then guaranteed for a year.</h2>
+      <p class="body lead" data-u="l">Mike Sr. and his son Mike Jr. lead one licensed team that handles the plumbing and the remodel around it.</p>
+    </div>
+    <div class="metrics rvx" data-rv data-step=".14">
+      <div class="metric"><span class="ix mono" data-u="m">Family</span><span class="num" data-u="w">4<sup>th</sup></span><i class="hl" data-u="h"></i><span class="lab small" data-u="l">Generation of a family-owned business</span></div>
+      <div class="metric"><span class="ix mono" data-u="m">Hours</span><span class="num" data-u="w">24<em>/</em>7</span><i class="hl" data-u="h"></i><span class="lab small" data-u="l">Emergency service, every hour of every day</span></div>
+      <div class="metric"><span class="ix mono" data-u="m">Record</span><span class="num" data-u="w">A+</span><i class="hl" data-u="h"></i><span class="lab small" data-u="l">Better Business Bureau rating, accredited since 2013</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- INSIDE THE WORK (dark): pinned repipe stage, 5 locked points -->
+<section class="stage dark" id="inside" data-hv="dark" aria-label="Inside a whole-house repipe">
+  <div class="pin" id="pin">
+    <div class="cam" id="cam"><picture><source media="(min-width:810px)" srcset="../img/repipe-manifold-wide.webp"><img src="../img/repipe-manifold.webp" loading="lazy" width="1600" height="1200" alt="A whole-house repipe by Al's Plumbing: a copper manifold wall with red and blue PEX runs and a shut-off on every line, beside a new water heater and expansion tank"></picture></div>
+    <div class="shade"></div>
+    <div class="ov" id="ov"><div class="ldr" id="ldr"><i></i></div></div>
+    <div class="sl"><div class="wrap"><div class="rule">
+      <div class="slot">
+        <div class="stg-head rvx" data-rv data-at="#inside" data-noexit>
+          <span class="tag mono red" data-u="m"><i></i>Our work, up close</span>
+          <h2 class="h2" data-u="l">Inside a whole-house repipe</h2>
+        </div>
+        <div class="cap rvx" id="cap" aria-live="polite"><span class="cnm" data-u="m"><span class="mono"></span><b></b></span><p class="cs small" data-u="l"></p></div>
+      </div>
+      <ol class="pts" id="pts">
+        <li class="pt rvx"><span class="pn" data-u="m"><span class="mono">01</span><b>Copper manifold</b></span><p class="ps small" data-u="l">One copper header feeds the whole house, soldered and strapped to the wall.</p></li>
+        <li class="pt rvx"><span class="pn" data-u="m"><span class="mono">02</span><b>A shut-off for every fixture</b></span><p class="ps small" data-u="l">Each line has its own valve, so one repair never means shutting off the house.</p></li>
+        <li class="pt rvx"><span class="pn" data-u="m"><span class="mono">03</span><b>Red and blue PEX runs</b></span><p class="ps small" data-u="l">Hot in red, cold in blue, each running straight to its fixture with no hidden joints.</p></li>
+        <li class="pt rvx"><span class="pn" data-u="m"><span class="mono">04</span><b>New water heater</b></span><p class="ps small" data-u="l">A new high-efficiency water heater, piped into the same wall.</p></li>
+        <li class="pt rvx"><span class="pn" data-u="m"><span class="mono">05</span><b>Expansion tank</b></span><p class="ps small" data-u="l">Takes up the pressure when water heats, easing the strain on valves and fixtures.</p></li>
+      </ol>
+      <p class="pend rvx" id="pend"><span data-u="l">Every line home-run to one wall, so you always know where to turn it off.</span></p>
+    </div></div></div>
+  </div>
+</section>
+
+<!-- FEATURED WORK (dark): sticky numbered sidebar scroll-spy -->
+<section class="dark work" id="work" data-hv="dark">
+  <div class="wrap"><div class="rule">
+    <div class="head center rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>Recent work</span>
+      <h2 class="h2" data-u="l">The plumbing, and the room around it</h2>
+      <p class="body lead" data-u="l">From the valve in the wall to the last tile, one team plans and builds it.</p>
+    </div>
+    <div class="feat">
+      <nav class="side" id="side" aria-label="Featured work">
+        <a class="on" href="#card1"><span class="n mono">01</span><span><div class="t">Kitchen remodel</div><div class="s">A kitchen built around the sink</div></span><i class="pg"><b></b></i></a>
+        <a href="#card2"><span class="n mono">02</span><span><div class="t">Bath remodel</div><div class="s">Stone tile, glass and a niche</div></span><i class="pg"><b></b></i></a>
+        <a href="#card3"><span class="n mono">03</span><span><div class="t">Bathroom remodel</div><div class="s">A soaking tub, set in</div></span><i class="pg"><b></b></i></a>
+      </nav>
+      <div class="cards" id="cards">
+        <article class="card rvx" id="card1" data-rv data-noexit>
+          <div class="img" data-u="c"><img src="../img/kitchen-04-wide.webp" loading="lazy" alt="Walnut kitchen island with drawers and stools, hallway beyond"></div>
+          <div class="cnt">
+            <div class="tw"><span class="mono" data-u="m">Kitchen remodel</span><h3 class="h3" data-u="l">A kitchen built around the sink</h3><p class="body" data-u="l">New sink, faucet and gas and water lines, finished with quartz and walnut.</p></div>
+            <div class="mrow">
+              <div class="mcard pop"><span class="k mono words">01</span><div><div class="v words">Quartz</div><div class="l mono words">Counters</div></div></div>
+              <div class="mcard pop"><span class="k mono words">02</span><div><div class="v words">Walnut</div><div class="l mono words">Island</div></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="card rvx" id="card2" data-rv data-noexit>
+          <div class="img" data-u="c"><img src="../img/tub-shower.webp" loading="lazy" style="object-position:50% 50%" alt="Finished bathroom: tub with a glass slider, beige stone tile with a mosaic band and a niche"></div>
+          <div class="cnt">
+            <div class="tw"><span class="mono" data-u="m">Bath remodel</span><h3 class="h3" data-u="l">Stone tile, glass and a niche</h3><p class="body" data-u="l">A tub-shower rebuilt from the studs out.</p></div>
+            <div class="quote pop">
+              <div class="q"><span class="mono">The brands we fit</span><blockquote>Al's installs American-made name brands like Moen, Rheem, Kohler and A.O.&nbsp;Smith, and works with insurance companies on water damage.</blockquote><div class="who"><b>Mike Ligi Sr. &amp; Mike Ligi Jr.</b><br><span class="mono">Father and son, Al's Plumbing</span></div></div>
+              <img class="ph" src="../img/pedestal-sink.webp" loading="lazy" alt="Console sink on chrome legs against a deep red wall, black-and-white mosaic floor">
+            </div>
+          </div>
+        </article>
+        <article class="card rvx" id="card3" data-rv data-noexit>
+          <div class="img" data-u="c"><img src="../img/freestanding-tub.webp" loading="lazy" style="object-position:50% 55%" alt="New white freestanding soaking tub with a floor-mounted brushed tub filler"></div>
+          <div class="cnt">
+            <div class="tw"><span class="mono" data-u="m">Bathroom remodel</span><h3 class="h3" data-u="l">A soaking tub, set in</h3><p class="body" data-u="l">Freestanding tub and floor-mounted filler, plumbed through the floor.</p></div>
+            <div class="mrow">
+              <div class="mcard pop"><span class="k mono words">01</span><div><div class="v words">Tub</div><div class="l mono words">Freestanding, for soaking</div></div></div>
+              <div class="mcard pop"><span class="k mono words">02</span><div><div class="v words">Filler</div><div class="l mono words">Floor-mounted</div></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- SERVICES (paper): 4-tab panel, one photo at a time -->
+<section class="light solutions sec" id="services" data-hv="light">
+  <div class="wrap"><div class="rule">
+    <div class="head rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>Services</span>
+      <h2 class="h2" data-u="l">Whatever the job, one call</h2>
+      <p class="body lead" data-u="l">Pick what you need. Every service below is done by the same licensed team.</p>
+    </div>
+    <div class="soltabs rvx" data-rv data-noexit data-fx="sol">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="panels" id="panels"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- CUSTOMERS (dark): review swipe deck -->
+<section class="dark cust sec" id="reviews" data-hv="dark">
+  <div class="wrap"><div class="rule">
+    <div class="head center rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>Reviews</span>
+      <h2 class="h2" data-u="l">What neighbors say after we leave</h2>
+      <p class="body lead" data-u="l">Recent Google reviews, quoted word for word.</p>
+    </div>
+    <div class="rvw rvx" data-rv data-noexit>
+     <div class="deck" id="deck" tabindex="0" data-u="r" aria-roledescription="carousel" aria-label="Google reviews: swipe the card or use the arrow keys">
+      <article class="tc rvx" role="group" aria-roledescription="slide" aria-label="Review 1 of 5"><div class="phw"><img class="ph" src="../img/shower-valve-rough.webp" loading="lazy" style="object-position:50% 45%" alt="" draggable="false"></div><div class="fd"></div>
+        <div class="tx"><div class="lg" data-u="m"><span class="st" aria-label="5 stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><span class="mono">Google · 10 months ago</span></div>
+        <p class="qt" data-u="l">“Emergency situation where we lost heat, pipes frozen, zero degree weather. Mike came over immediately, diagnosed and repaired pipes and system. Heat back up, saved the day!”</p>
+        <div class="au" data-u="r"><b>Stephen Reedy</b><span class="mono">No heat, frozen pipes</span></div></div>
+        <span class="pc mono">Photo: Al's shower-valve rough-in</span></article>
+      <article class="tc rvx" role="group" aria-roledescription="slide" aria-label="Review 2 of 5"><div class="phw"><img class="ph" src="../img/kitchen-03.webp" loading="lazy" style="object-position:50% 40%" alt="" draggable="false"></div><div class="fd"></div>
+        <div class="tx"><div class="lg" data-u="m"><span class="st" aria-label="5 stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><span class="mono">Google · 7 months ago</span></div>
+        <p class="qt" data-u="l">“Exceptional service from Al's Plumbing in Shelton! … Mike Sr. came out within hours of my call. He scheduled a next-morning water heater replacement … Mike Jr. and his 'apprentice' arrived right on time, completing the job quickly and cleanly.”</p>
+        <div class="au" data-u="r"><b>Jane Viebranz</b><span class="mono">Water heater, Shelton</span></div></div>
+        <span class="pc mono">Photo: Al's kitchen remodel</span></article>
+      <article class="tc rvx" role="group" aria-roledescription="slide" aria-label="Review 3 of 5"><div class="phw"><img class="ph" src="../img/kitchen-01.webp" loading="lazy" style="object-position:50% 45%" alt="" draggable="false"></div><div class="fd"></div>
+        <div class="tx"><div class="lg" data-u="m"><span class="st" aria-label="5 stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><span class="mono">Google · 5 months ago</span></div>
+        <p class="qt" data-u="l">“Al's took care of a main sewer clog at my house in record time. … When the snake wasnt doing the job they pulled out the jetter and camera! Cleaned up their mess (which was really mine from the sewer back up).”</p>
+        <div class="au" data-u="r"><b>Jeff Hunt</b><span class="mono">Main sewer clog</span></div></div>
+        <span class="pc mono">Photo: Al's kitchen remodel</span></article>
+      <article class="tc rvx" role="group" aria-roledescription="slide" aria-label="Review 4 of 5"><div class="phw"><img class="ph" src="../img/kitchen-05.webp" loading="lazy" style="object-position:50% 40%" alt="" draggable="false"></div><div class="fd"></div>
+        <div class="tx"><div class="lg" data-u="m"><span class="st" aria-label="5 stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><span class="mono">Google · a month ago</span></div>
+        <p class="qt" data-u="l">“Al's Plumbing took the time to explain what they were seeing and why they believed replacement was unnecessary. Their honesty gave me peace of mind, and subsequent opinions from other companies confirmed they were right.”</p>
+        <div class="au" data-u="r"><b>Maggie Nelson</b><span class="mono">Boiler second opinion</span></div></div>
+        <span class="pc mono">Photo: Al's kitchen remodel</span></article>
+      <article class="tc rvx" role="group" aria-roledescription="slide" aria-label="Review 5 of 5"><div class="phw"><img class="ph" src="../img/well-tank.webp" loading="lazy" style="object-position:50% 50%" alt="" draggable="false"></div><div class="fd"></div>
+        <div class="tx"><div class="lg" data-u="m"><span class="st" aria-label="5 stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><span class="mono">Google · 2 months ago</span></div>
+        <p class="qt" data-u="l">“Mike Sr. and Mike Jr. (his son) came and installed hot water heater and fixed the other issues. Appreciated their promptness and how they explained everything, it was nice to hear about a long time family business…”</p>
+        <div class="au" data-u="r"><b>Amy C</b><span class="mono">Main drain and water heater</span></div></div>
+        <span class="pc mono">Photo: Al's well-tank install</span></article>
+     </div>
+     <div class="rnav" data-u="r"><button class="rprev" aria-label="Previous review"><svg viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button><button class="rnext" aria-label="Next review"><svg viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></button><span class="rc mono" id="rc">01 / 05</span><span class="hint mono">Swipe the card, or use the arrows</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- HOW IT WORKS + WHAT IT COSTS (paper, Lateral's dark CTA card) -->
+<section class="light how sec has-bp" data-hv="light">
+  <div class="bp"><picture><source media="(min-width:810px)" srcset="../img/la-steps-drain-wide.webp"><img src="../img/la-steps-drain-tall.webp" loading="lazy" alt="An old copper drain line and its Y-fitting running under the floor joists of a basement, daylight coming through the basement window"></picture><div class="bf"></div></div>
+  <div class="wrap"><div class="rule">
+    <div class="head rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>How it works</span>
+      <h2 class="h2" data-u="l">From your call to a finished job</h2>
+    </div>
+    <div class="steps rvx" data-rv data-step=".38" data-fx="steps">
+      <div class="step" data-u="r"><i class="tr"><b></b></i><span class="n">01</span><h3>Call or text.</h3><p class="body">Any hour. Tell us what's going on and where you are.</p></div>
+      <div class="step" data-u="r"><i class="tr"><b></b></i><span class="n">02</span><h3>Free estimate.</h3><p class="body">We look, explain your options in plain words and put the price in writing.</p></div>
+      <div class="step" data-u="r"><i class="tr"><b></b></i><span class="n">03</span><h3>You say go.</h3><p class="body">Nothing starts until you approve it.</p></div>
+      <div class="step" data-u="r"><i class="tr"><b></b></i><span class="n red">04</span><h3>Done, and guaranteed.</h3><p class="body">Cleaned up, tested, and covered by a one-year labor warranty.</p></div>
+    </div>
+    <div class="cta rvx" data-rv data-noexit data-step=".25">
+      <div class="cl">
+        <div class="head" style="gap:24px"><span class="tag mono" data-u="m"><i></i>Prices</span><h3 class="h3" style="font-size:40px;line-height:1.15" data-u="l">What it costs</h3></div>
+        <div class="lines">
+          <p class="body" data-u="r"><b>Free written estimates,</b> usually within 24–48 business hours.</p>
+          <p class="body" data-u="r"><b>Annual Maintenance Program: $195 a year</b> for a full inspection, a water-heater flush and priority scheduling.</p>
+          <p class="body" data-u="r">Pay by card, cash or check; financing available — ask when you call.</p>
+        </div>
+        <span class="mono lic" data-u="m">CT plumbing licence P-1 0289560 · CT HIC 519787</span>
+      </div>
+      <div class="cr" data-u="c"><img src="../img/kitchen-06-wide.webp" loading="lazy" style="object-position:40% 55%" alt="Undermount double sink with a gooseneck faucet in marble-look quartz, dark cabinets below"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- SERVICE AREA (dark) -->
+<section class="dark area sec has-bp" data-hv="dark">
+  <div class="bp"><picture><source media="(min-width:810px)" srcset="../img/la-area-joists-wide.webp"><img src="../img/la-area-joists-tall.webp" loading="lazy" alt="Copper water lines and an old brass fitting running along the wooden floor joists of a basement ceiling"></picture><div class="bf"></div></div>
+  <div class="wrap"><div class="rule">
+    <div class="head rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>Service area</span>
+      <h2 class="h2" data-u="l">Where we work</h2>
+      <p class="body lead" data-u="l">From Shelton across Fairfield, New Haven and Hartford counties.</p>
+    </div>
+    <ul class="towns rvx" data-rv data-fx="cols">
+      <li data-u="r">Shelton</li><li data-u="r">Milford</li><li data-u="r">Orange</li><li data-u="r">Trumbull</li><li data-u="r">Monroe</li><li data-u="r">Derby</li><li data-u="r">Ansonia</li><li data-u="r">Seymour</li><li data-u="r">Stratford</li><li data-u="r">Bridgeport</li><li data-u="r">Fairfield</li><li data-u="r">Woodbridge</li><li data-u="r">Hamden</li><li data-u="r">North Haven</li><li data-u="r">New Haven</li><li data-u="r">East Haven</li><li data-u="r">Branford</li><li data-u="r">Oxford</li><li data-u="r">Beacon Falls</li><li data-u="r">Cheshire</li>
+    </ul>
+    <div class="rvx" data-rv><p class="body ask" data-u="r">Not on the list? Call or text <a href="tel:+12032983856">(203) 298-3856</a> and we'll tell you straight away.</p></div>
+  </div></div>
+</section>
+
+<!-- FAQ (paper) -->
+<section class="light faq sec" data-hv="light">
+  <div class="wrap"><div class="rule fade">
+    <div class="head rvx" data-rv>
+      <span class="tag mono" data-u="m"><i></i>FAQ</span>
+      <h2 class="h2" data-u="l">Straight answers</h2>
+      <p class="body lead" data-u="l">The four things people ask before they call.</p>
+    </div>
+    <div class="qlist rvx" id="qlist" data-rv data-step=".3">
+      <div class="qa" data-u="r"><button aria-expanded="false">Do you really answer at night?<svg viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button><div class="ans"><div><p class="body">Yes. Emergency service runs 24 hours a day, 7 days a week, for burst pipes, backups and no hot water.</p></div></div></div>
+      <div class="qa" data-u="r"><button aria-expanded="false">Is the estimate free?<svg viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button><div class="ans"><div><p class="body">Yes. We look at the job, explain your options and give you a written price before anything starts.</p></div></div></div>
+      <div class="qa" data-u="r"><button aria-expanded="false">Are you licensed?<svg viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button><div class="ans"><div><p class="body">Yes. Al's holds Connecticut plumbing licence P-1 0289560 and home-improvement registration HIC 519787.</p></div></div></div>
+      <div class="qa" data-u="r"><button aria-expanded="false">Do you guarantee your work?<svg viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button><div class="ans"><div><p class="body">Every job comes with a one-year labor warranty.</p></div></div></div>
+    </div>
+  </div></div>
+</section>
+
+<footer class="dark" id="contact" data-hv="dark">
+  <div class="wrap">
+    <div class="fr rvx" data-rv data-noexit><h3 class="h3" data-u="l">Call or text, any hour.</h3><a class="mono totop" href="#top" data-u="m">Back to top ↑</a></div>
+    <div class="cols rvx" data-rv data-noexit data-step=".3">
+      <div class="lg" data-u="r"><img src="../img/logo-white.png" alt="Al's Plumbing"></div>
+      <div data-u="r"><h6>Site</h6><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a href="book/">Book online</a></div>
+      <div data-u="r"><h6>Contact</h6><a href="tel:+12032983856">(203) 298-3856, call or text</a><span>Open 24 hours</span><span>Shelton, Connecticut</span></div>
+      <div data-u="r"><h6>Al's Plumbing LLC</h6><span>CT P-1 0289560</span><span>CT HIC 519787</span><span>Family-owned since 1951</span></div>
+    </div>
+    <div class="wordw"><div class="word" id="fword" aria-hidden="true"><span class="lt">A</span><span class="lt">l</span><span class="lt">’</span><span class="lt">s</span><span class="lt"> </span><span class="lt">P</span><span class="lt">l</span><span class="lt">u</span><span class="lt">m</span><span class="lt">b</span><span class="lt">i</span><span class="lt">n</span><span class="lt">g</span></div></div>
+    <div class="credit rvx" data-rv data-noexit><span data-u="m" style="color:#fff">Al's Plumbing LLC</span><span data-u="m">Shelton, Connecticut</span></div>
+  </div>
+</footer>
+
+<script>
+/* ---------- spring -> CSS linear() easing (Lateral rebuild helper) ---------- */
+function springEase(o){
+  let k,c,m=o.mass||1;
+  if(o.duration){ const z=1-(o.bounce||0); const w=(z<1?6.9/(z*o.duration):9.2/o.duration); k=w*w*m; c=2*z*w*m; }
+  else { k=o.stiffness; c=o.damping; }
+  let x=0,v=0,t=0,dt=1/240,pts=[0],T=0;
+  for(let i=0;i<240*6;i++){ const a=(-k*(x-1)-c*v)/m; v+=a*dt; x+=v*dt; t+=dt; if(i%4===3)pts.push(+x.toFixed(4)); if(Math.abs(x-1)<0.0015&&Math.abs(v)<0.01){T=t;break;} }
+  if(!T)T=t; pts.push(1);
+  return {easing:'linear('+pts.join(',')+')',duration:T*1000};
+}
+let hasLinear=true; try{ document.createElement('div').animate([{opacity:0},{opacity:1}],{duration:1,easing:'linear(0,1)'}).cancel(); }catch(e){ hasLinear=false; }
+const sp=o=>{const s=springEase(o); return hasLinear?s:{easing:'cubic-bezier(.22,1,.36,1)',duration:s.duration};};
+const SP_HERO=sp({stiffness:125,damping:30}), SP_COUNT=sp({duration:1.5,bounce:.2}), SP_POP=sp({stiffness:200,damping:40}), SP_WORD=sp({duration:.7,bounce:0});
+const SP_LINE=SP_HERO;  /* masked line rise rides Lateral's hero spring (125/30, no visible overshoot) */
+const TAB_EASE='cubic-bezier(.12,.23,.17,.99)', FADE='cubic-bezier(.25,.1,.25,1)', SETTLE='cubic-bezier(.22,1,.36,1)';
+const clamp=(v,a=0,b=1)=>v<a?a:v>b?b:v;
+function rise(el,y,spring,delay,op=1){
+  el.animate([{transform:'translateY('+y+'px)'},{transform:'translateY(0)'}],{duration:spring.duration,easing:spring.easing,delay,fill:'both'});
+  el.animate([{opacity:0},{opacity:op}],{duration:Math.min(900,spring.duration),easing:FADE,delay,fill:'both'});
+}
+
+/* ---------- pace limiter (skill scripts/scroll-film/pace.js, round 8; top speed 1.15 screens/s per MOTION.md) ---------- */
+window.PACE = (() => {
+  const q = (k, v) => { const m = location.search.match(new RegExp('[?&]' + k + '=([\\d.]+)')); return m ? +m[1] : v; };
+  const V = q('pv', 1.15), A = q('pa', 4), D = q('pd', 4.5), T = q('pt', .8), TS = q('ps', .028);
+  return { on: !/[?&]pace=0\b/.test(location.search), V, A, D, T, TS,
+    jump(m, p) { m.pp = m.s1 = m.s2 = p; m.pv = 0; return p; },
+    step(m, p, dt, sp) {
+      if (m.pp === undefined || m.pp === null || m.s2 === undefined) return this.jump(m, p);
+      const d = (p - m.pp) * sp, ad = Math.abs(d), dir = d < 0 ? -1 : 1;
+      if (ad < .0004) { m.pp = p; m.pv = 0; }
+      else {
+        let v = (m.pv || 0) * dir;
+        const top = Math.max(V, ad / T), vt = Math.min(top, Math.sqrt(2 * D * ad));
+        v = v < 0 ? v + 2 * D * dt : v + A * dt * (top / V);
+        if (v > vt) v = vt;
+        const st = v * dt;
+        if (st >= ad) { m.pp = p; m.pv = 0; } else { m.pv = v * dir; m.pp += dir * st / sp; }
+      }
+      if (TS <= 0) { m.s1 = m.s2 = m.pp; return m.pp; }
+      const k = 1 - Math.exp(-dt / TS);
+      m.s1 += (m.pp - m.s1) * k; m.s2 += (m.s1 - m.s2) * k;
+      if (m.pp === p && Math.abs(m.s2 - p) * sp < .0005) { m.s1 = m.s2 = p; return p; }
+      return m.s2;
+    } };
+})();
+
+const html=document.documentElement;
+const TOUCH=matchMedia('(hover: none) and (pointer: coarse)').matches;
+const isPhone=()=>innerWidth<810;
+let vh=innerHeight;
+
+/* ---------- hero: the photo is there on the first frame; a slow settle, then words stack in ---------- */
+const heroBg=document.getElementById('heroBg'), heroPar=document.getElementById('heroPar'), heroSec=document.querySelector('.hero');
+heroBg.animate([{opacity:.86},{opacity:1}],{duration:1000,easing:'cubic-bezier(.44,0,.11,1)',fill:'backwards'});
+heroBg.animate([{transform:'scale(1.045)'},{transform:'scale(1)'}],{duration:1900,easing:SETTLE,fill:'backwards'});
+
+/* ---------- header: variant by section under it (Lateral), always visible (Call stays on screen) ---------- */
+const hdr=document.getElementById('hdr'), zones=[...document.querySelectorAll('[data-hv]')], menu=document.getElementById('menu');
+function headerUpdate(){
+  if(menu.classList.contains('open'))return;
+  const probe=hdr.offsetHeight/2;
+  for(const z of zones){const r=z.getBoundingClientRect(); if(r.top<=probe&&r.bottom>probe){ if(hdr.dataset.v!==z.dataset.hv)hdr.dataset.v=z.dataset.hv; break;}}
+}
+const burger=document.querySelector('.burger');
+let prevV='hero';
+burger.addEventListener('click',()=>{const o=!menu.classList.contains('open');
+  if(o){prevV=hdr.dataset.v;}
+  menu.classList.toggle('open',o);hdr.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);menu.setAttribute('aria-hidden',!o);
+  hdr.dataset.v=o?'dark':prevV; if(!o)headerUpdate();
+  menu.querySelectorAll('.mi').forEach((a,i)=>a.style.transitionDelay=(o?i*0.06:0)+'s');});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(menu.classList.contains('open'))burger.click();}));
+
+/* ---------- in-view helper (Framer threshold .5) ---------- */
+function onView(els,cb,thr=.5,once=true){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cb(e.target,true);if(once)io.unobserve(e.target);}else if(!once)cb(e.target,false);}),{threshold:thr});els.forEach(el=>io.observe(el));}
+onView([...document.querySelectorAll('.fade')],el=>el.animate([{opacity:0},{opacity:1}],{duration:900,easing:FADE,fill:'both'}),.15);
+
+/* ---------- prepare photos 2000px ahead (load + decode before they arrive) ---------- */
+const prep=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting)return; e.target.querySelectorAll('img').forEach(im=>{ if(im.loading==='lazy')im.loading='eager'; if(im.decode)im.decode().catch(()=>{}); }); }),{rootMargin:'2000px 0px 2000px 0px'});
+document.querySelectorAll('section,footer').forEach(s=>prep.observe(s));
+
+/* ============ MASKED LINES + TIMED STACKED REVEALS ============ */
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function splitLines(el){
+  if(el._src===undefined) el._src=el.textContent.replace(/[ \t\n\r]+/g,' ').trim();
+  if(!el._src){ el.innerHTML=''; return; }
+  const words=el._src.split(' ');
+  el.innerHTML=words.map(w=>'<span class="wd">'+esc(w)+'</span>').join(' ');
+  if(!el.getClientRects().length){ el.textContent=el._src; return; }
+  const lines=[]; let top=null;
+  el.querySelectorAll('.wd').forEach(w=>{const t=w.offsetTop; if(top===null||t>top+2){lines.push([]);top=t;} lines[lines.length-1].push(w.textContent);});
+  el.innerHTML=lines.map(l=>'<span class="ln"><span class="li">'+esc(l.join(' '))+'</span></span>').join('');
+}
+function maskUnit(el){
+  if(el._m)return; el._m=1; const cs=getComputedStyle(el), li=document.createElement('span'); li.className='li';
+  if(cs.display.includes('flex')){ Object.assign(li.style,{display:'flex',alignItems:cs.alignItems,gap:cs.gap,flexWrap:cs.flexWrap,justifyContent:cs.justifyContent,flexDirection:cs.flexDirection}); }
+  while(el.firstChild) li.appendChild(el.firstChild); el.appendChild(li); el.classList.add('mk');
+}
+function prepUnits(units,resplit){ units.forEach(u=>{ if(u.dataset.u==='m')maskUnit(u); else if(u.dataset.u==='l'&&(resplit||!u._split)){u._split=1;splitLines(u);} }); }
+/* one unit: l/m = masked line rise (lines 0.1s apart), r = Lateral rise y30 spring(1.5,.2), c = clip-path rise + slow 1.06 -> 1 settle,
+   w = set figure revealed by a left-to-right clip-path wipe, h = hairline drawn left to right (scaleX) */
+function playUnit(u,d,anims,y=30){
+  const t=u.dataset.u, ms=d*1000;
+  if(t==='l'||t==='m') u.querySelectorAll('.li').forEach((li,j)=>anims.push(li.animate([{transform:'translateY(112%)'},{transform:'translateY(0)'}],{duration:SP_LINE.duration,easing:SP_LINE.easing,delay:ms+j*100,fill:'backwards'})));
+  else if(t==='r'){ anims.push(u.animate([{transform:'translateY('+y+'px)'},{transform:'translateY(0)'}],{duration:SP_COUNT.duration,easing:SP_COUNT.easing,delay:ms,fill:'backwards'}));
+    anims.push(u.animate([{opacity:0},{opacity:1}],{duration:900,easing:FADE,delay:ms,fill:'backwards'})); }
+  else if(t==='c'){ anims.push(u.animate([{clipPath:'inset(100% 0% 0% 0% round 4px)'},{clipPath:'inset(0% 0% 0% 0% round 4px)'}],{duration:1300,easing:TAB_EASE,delay:ms,fill:'backwards'}));
+    const im=u.querySelector('img'); if(im) anims.push(im.animate([{transform:'scale(1.06)'},{transform:'scale(1)'}],{duration:2200,easing:SETTLE,delay:ms,fill:'backwards'})); }
+  else if(t==='w') anims.push(u.animate([{clipPath:'inset(-10% 100% -10% 0%)'},{clipPath:'inset(-10% 0% -10% 0%)'}],{duration:1250,easing:TAB_EASE,delay:ms,fill:'backwards'}));
+  else if(t==='h') anims.push(u.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:1100,easing:TAB_EASE,delay:ms,fill:'backwards'}));
+}
+const unitsOf=el=>[...el.querySelectorAll('[data-u]')].filter(u=>u.closest('.rvx')===el);
+let groups=[];
+function buildGroups(){
+  groups=[...document.querySelectorAll('[data-rv]')].map(el=>({el,at:el.dataset.at?document.querySelector(el.dataset.at):el,base:+(el.dataset.d||0),step:+(el.dataset.step||.3),y:+(el.dataset.y||30),
+    exit:!('noexit' in el.dataset),fx:el.dataset.fx||'',on:false,anims:[],top:0,bot:0,op:1,units:unitsOf(el)}));
+}
+function playGroup(g){
+  g.on=true; g.el.classList.add('on');
+  if(g.fx==='cols'){ const cols=getComputedStyle(g.el).gridTemplateColumns.split(' ').length; g.units.forEach((u,i)=>playUnit(u,g.base+(i%cols)*.3+Math.floor(i/cols)*.06,g.anims,14)); }
+  else g.units.forEach((u,i)=>{ const d=g.base+i*g.step; playUnit(u,d,g.anims,g.y);
+    if(g.fx==='steps'){ /* steps light in order along the line: number brightens, its stretch of rule fills */
+      g.anims.push(u.querySelector('.n').animate([{opacity:.18},{opacity:1}],{duration:600,easing:FADE,delay:(d+.15)*1000,fill:'backwards'}));
+      g.anims.push(u.querySelector('.tr b').animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:700,easing:TAB_EASE,delay:d*1000,fill:'backwards'})); } });
+  if(g.fx==='sol') playPanel(panels.children[tabI],.45);
+  if(g.fx==='rev') playCard(RV.cards[RV.order[0]],.55);
+}
+function resetGroup(g){
+  g.anims.forEach(a=>a.cancel()); g.anims=[]; g.on=false; g.el.classList.remove('on');
+  if(g.fx==='rev') RV.cards.forEach(resetCard);
+}
+function measureGroups(){ const y=scrollY; groups.forEach(g=>{ g.top=g.at.getBoundingClientRect().top+y; g.bot=g.el.getBoundingClientRect().bottom+y; }); }
+/* trigger: top crosses 88% of the screen -> play (stays). Back below the screen -> rewind. Leaving upward: scroll-led fade to 0.3, never gone. */
+function groupsUpdate(y){
+  for(const g of groups){
+    const top=g.top-y;
+    if(!g.on){ if(top<vh*.88||g.bot-y<=vh) playGroup(g); }
+    else if(top>vh+10) resetGroup(g);
+    if(g.exit){ const b=g.bot-y, e=clamp((vh*.3-b)/(vh*.3)), op=Math.round((1-.7*e)*100)/100; if(op!==g.op){ g.op=op; g.el.style.opacity=op===1?'':op; } }
+  }
+}
+
+/* ---------- product cards: rise y20 spring 200/40; words stagger (kept from round 1) ---------- */
+document.querySelectorAll('.words').forEach(el=>{el.innerHTML=el.textContent.split(' ').map(w=>'<span class="w">'+w+'</span>').join(' ');});
+document.querySelectorAll('.pop').forEach(el=>{el.style.opacity=0;});
+onView([...document.querySelectorAll('.pop')],el=>{
+  rise(el,20,SP_POP,0);
+  el.querySelectorAll('.w').forEach((w,i)=>{w.animate([{transform:'translateY(10px)'},{transform:'translateY(0)'}],{duration:SP_WORD.duration,easing:SP_WORD.easing,delay:200+i*20,fill:'both'});w.animate([{opacity:.001},{opacity:1}],{duration:SP_WORD.duration,easing:FADE,delay:200+i*20,fill:'both'});});
+},.35);
+
+/* ---------- SIGNATURE: sticky numbered sidebar scroll-spy (+ a progress rule per item, paced) ---------- */
+const sideItems=[...document.querySelectorAll('#side a')], cards=[...document.querySelectorAll('#cards .card')], sideFill=sideItems.map(a=>a.querySelector('.pg b'));
+let active=0;
+function sizeSub(a,on){const s=a.querySelector('.s'); s.style.height=on?s.scrollHeight+'px':'0px';}
+function setActive(i){ if(i===active)return; active=i; sideItems.forEach((a,j)=>{const on=j===i;a.classList.toggle('on',on);sizeSub(a,on);}); }
+sizeSub(sideItems[0],true);
+function spy(){ const h=innerHeight; let best=-1;
+  cards.forEach((c,i)=>{const r=c.getBoundingClientRect();const vis=Math.max(0,Math.min(r.bottom,h)-Math.max(r.top,0));if(vis/Math.min(r.height,h)>=.5)best=i;});
+  if(best>=0)setActive(best); else if(cards[0].getBoundingClientRect().top>0)setActive(0); }
+sideItems.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();cards[i].scrollIntoView({behavior:'smooth',block:'start'});}));
+const WK={tops:[],spans:[],s0:0,s1:1,sp:1,p:-1,
+  measure(){ const y=scrollY; this.tops=cards.map(c=>c.getBoundingClientRect().top+y); const hs=cards.map(c=>c.offsetHeight);
+    this.spans=this.tops.map((t,i)=>i<cards.length-1?this.tops[i+1]-t:hs[i]); this.s0=this.tops[0]-vh*.5; this.s1=this.tops[cards.length-1]+hs[cards.length-1]-vh*.5; this.sp=(this.s1-this.s0)/vh; },
+  raw(y){ return clamp((y-this.s0)/(this.s1-this.s0)); }, live(y){ return y>this.s0-vh&&y<this.s1+vh; },
+  update(p){ const Y=this.s0+p*(this.s1-this.s0)+vh*.5; sideFill.forEach((b,i)=>{ b.style.transform='scaleX('+clamp((Y-this.tops[i])/this.spans[i]).toFixed(4)+')'; }); } };
+
+/* ---------- SIGNATURE: 4-tab services panel ----------
+   Lateral auto-advances every 5s. Here: 9s per tab, only while the panel is on screen, and it stops for good on any tap or click.
+   Round 2: the photo changes with a slow clip-path wipe (rising, over the previous photo) + 1.06 -> 1 settle; the active tab's lines stack in. */
+const SOL=[
+  {t:'Homes',img:'boiler-indirect.webp',pos:'50% 45%',cap:'Boiler room: indirect hot-water tank, new copper piping',sv:[
+    ['Plumbing repairs & drains','Leaks, slow drains and main-line clogs cleared, with hydro jetting and camera checks when it\'s deeper.'],
+    ['Water heaters & boilers','New, replaced or repaired, tank or indirect, and winterized before the cold sets in.'],
+    ['Repiping & leak detection','Hidden leaks found before they spread, and old lines replaced with a clean new system.']]},
+  {t:'Remodels',img:'shower-tile.webp',pos:'50% 55%',cap:'Walk-in shower in tall glazed tile, with a bench',sv:[
+    ['Bathroom remodels','From the valve in the wall to the last tile, one team plans and builds it.'],
+    ['Kitchen & basement remodels','New sinks, gas and water lines, and the whole room around them.']]},
+  {t:'Emergencies',img:'old-drain.webp',pos:'50% 50%',cap:'An old basement drain run, before replacement',sv:[
+    ['24/7 emergency plumbing','Burst pipes, backups and no hot water, answered any hour of any day.'],
+    ['Sump pumps & water damage','Basements kept dry, and help with the clean-up and your insurance claim if water gets in.']]},
+  {t:'Businesses',img:'drain-lines.webp',pos:'50% 50%',cap:'New PVC drain lines under an opened ceiling',sv:[
+    ['Commercial & industrial plumbing','Service, installs and water heaters for businesses and facilities.']]}];
+const TAB_MS=9000;
+const tabs=document.getElementById('tabs'), panels=document.getElementById('panels');
+panels.setAttribute('data-u','r');
+SOL.forEach((s,i)=>{
+  const b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.setAttribute('data-u','r');b.innerHTML=s.t+'<span class="bar"><i></i></span>';b.addEventListener('click',()=>{stopAuto();showTab(i);});tabs.appendChild(b);
+  const p=document.createElement('div');p.className='panel rvx';p.setAttribute('role','tabpanel');
+  p.innerHTML='<div class="pl"><h3 class="h4" data-u="m">'+s.t+'</h3><div class="sv">'+s.sv.map(v=>'<div><b data-u="m">'+v[0]+'</b><span class="small" data-u="l">'+v[1]+'</span></div>').join('')+'</div></div><div class="pr"><img class="top" src="../img/'+s.img+'" style="object-position:'+s.pos+'" loading="lazy" alt="'+s.cap+'"><div class="sh"></div><span class="cap mono" data-u="m">'+s.cap+'</span></div>';
+  p.addEventListener('pointerdown',stopAuto);
+  p._anims=[];
+  panels.appendChild(p);
+});
+function playPanel(p,base){ p._anims.forEach(a=>a.cancel()); p._anims=[]; p.classList.add('on'); unitsOf(p).forEach((u,k)=>playUnit(u,base+k*.22,p._anims,10)); }
+let tabI=-1, auto=true, barAnim=null, inView=false, wipeT=0;
+function showTab(i,first){
+  const old=tabI; if(i===old)return; tabI=i;
+  [...tabs.children].forEach((t,j)=>{t.classList.toggle('on',j===i);t.setAttribute('aria-selected',j===i);});
+  [...panels.children].forEach((p,j)=>{ if(j!==i){ p.classList.remove('on'); p._anims.forEach(a=>a.cancel()); p._anims=[]; } });
+  const p=panels.children[i], pr=p.querySelector('.pr'), top=pr.querySelector('img.top');
+  pr.querySelectorAll('img.under').forEach(x=>x.remove());
+  if(first){ p.classList.add('on'); }
+  else {
+    if(old>=0){ const prev=panels.children[old].querySelector('img.top'); const u=document.createElement('img'); u.className='under'; u.alt=''; u.src=prev.src; u.style.objectPosition=prev.style.objectPosition; pr.insertBefore(u,pr.firstChild); clearTimeout(wipeT); wipeT=setTimeout(()=>u.remove(),1600); }
+    playPanel(p,.15);
+    p._anims.push(top.animate([{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)'}],{duration:1400,easing:TAB_EASE,fill:'backwards'}));
+    p._anims.push(top.animate([{transform:'scale(1.06)'},{transform:'scale(1)'}],{duration:2200,easing:SETTLE,fill:'backwards'}));
+  }
+  barAnim&&barAnim.cancel(); tabs.querySelectorAll('.bar i').forEach(b=>b.style.transform='scaleX(0)');
+  const bar=tabs.children[i].querySelector('.bar i');
+  if(auto){ barAnim=bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:TAB_MS,easing:'steps('+Math.round(TAB_MS/1000*30)+',end)',fill:'forwards'}  /* progress hairline steps at 30fps */); barAnim.onfinish=()=>{ if(auto) showTab((i+1)%SOL.length); }; if(!inView) barAnim.pause(); }
+  else { bar.style.transform='scaleX(1)'; barAnim=null; }
+}
+function stopAuto(){ if(!auto)return; auto=false; if(barAnim){barAnim.onfinish=null;barAnim.cancel();barAnim=null;} tabs.querySelectorAll('.bar i').forEach(b=>b.style.transform='scaleX(0)'); if(tabI>=0) tabs.children[tabI].querySelector('.bar i').style.transform='scaleX(1)'; }
+showTab(0,true);
+new IntersectionObserver(es=>es.forEach(e=>{inView=e.isIntersecting; if(barAnim){ inView?barAnim.play():barAnim.pause(); }}),{threshold:.35}).observe(panels);
+
+/* ============ INSIDE THE WORK: pinned repipe stage ============
+   5 parts + a closing line. The camera (2D translate + scale on the real photo) glides to each part on the paced progress;
+   crossing a point starts a timed label (masked line rise) and a leader line that draws from the part to its label. */
+const ST={sec:document.getElementById('inside'),pin:document.getElementById('pin'),cam:document.getElementById('cam'),ov:document.getElementById('ov'),ldr:document.getElementById('ldr'),
+  pts:[...document.querySelectorAll('#pts .pt')],pend:document.getElementById('pend'),cap:document.getElementById('cap'),head:document.querySelector('#inside .stg-head'),
+  PTS:[1.0,2.1,3.2,4.3,5.4,6.5],RUN:6.9,sp:6.9,p:-1,act:0,lab:[false,false,false,false,false,false,false],T:0,H:1,W:1,iw:1,ih:1,X:0,Y:0,E:[],dots:[],ldrAnim:null};
+ST.ANC=[null,[.594,.542],[.678,.473],[.639,.275],[.2625,.567],[.3375,.542]];  /* image fractions, checked on the photo: header pipe, a yellow valve handle, a blue PEX run, the heater body, the grey tank */
+ST.KD=[[.5,.5,1],[.594,.542,1.7],[.678,.473,2.3],[.639,.275,1.6],[.2625,.567,2.2],[.3375,.542,2.4],[.5,.5,1]];
+ST.KM=[[.44,.5,1],[.594,.542,1.35],[.678,.473,1.7],[.639,.275,1.3],[.2625,.567,1.35],[.3375,.542,1.7],[.44,.5,1]];
+ST.F=[0,...ST.PTS.map(s=>s/ST.RUN)];
+ST.TRIG=ST.F.map((f,i)=>i?f-.4*(f-ST.F[i-1]):0);
+ST.TXT=ST.pts.map(li=>({n:li.querySelector('.pn .mono').textContent,name:li.querySelector('.pn b').textContent,s:li.querySelector('.ps').textContent}));
+ST.ANC.forEach((a,i)=>{ if(!a)return; const d=document.createElement('i'); d.className='dot'; ST.ov.appendChild(d); ST.dots[i]=d; });
+ST.pts.forEach(li=>li._anims=[]); ST.pend._anims=[]; ST.cap._anims=[];
+ST.measure=function(){
+  const y=scrollY; this.T=this.sec.getBoundingClientRect().top+y; this.H=this.pin.offsetHeight; this.W=this.pin.clientWidth; this.sp=this.RUN;
+  this.iw=Math.max(this.W,this.H*4/3); this.ih=this.iw*.75; this.cam.style.width=this.iw+'px'; this.cam.style.height=this.ih+'px';
+  const pr=this.pin.getBoundingClientRect(), ph=isPhone(), hd=hdr.offsetHeight;
+  if(ph){ const st=this.pin.querySelector('.slot').getBoundingClientRect().top-pr.top; this.slotTop=st; this.X=this.W*.5; this.Y=hd+(st-hd)*.5; }
+  else { const rr=this.pin.querySelector('.sl .rule').getBoundingClientRect(); this.colR=rr.right-pr.left; this.pnY=this.pts.map(li=>{const r=li.querySelector('.pn').getBoundingClientRect(); return r.top-pr.top+r.height/2;}); this.X=this.W*.66; this.Y=this.H*.5+hd*.35; }
+  this.points=this.PTS.map(s=>Math.round(this.T+s*this.H));
+  this.p=-1;
+};
+ST.raw=function(y){ return clamp((y-this.T)/(this.RUN*this.H)); };
+ST.live=function(y){ return y>this.T-vh&&y<this.T+(this.RUN+1)*this.H; };
+const sm=t=>t*t*(3-2*t);
+ST.camAt=function(p){
+  const K=isPhone()?this.KM:this.KD, F=this.F; let k=0; while(k<F.length-2&&p>=F[k+1])k++;
+  const t=sm(clamp((p-F[k])/(F[k+1]-F[k]))), a=K[k], b=K[k+1];
+  const s=Math.exp(Math.log(a[2])+(Math.log(b[2])-Math.log(a[2]))*t), cx=a[0]+(b[0]-a[0])*t, cy=a[1]+(b[1]-a[1])*t;
+  let tx=this.X-s*cx*this.iw, ty=this.Y-s*cy*this.ih;
+  tx=clamp(tx,this.W-s*this.iw,0); ty=clamp(ty,this.H-s*this.ih,0);
+  return [tx,ty,s];
+};
+function playLabel(el,on){ el._anims.forEach(a=>a.cancel()); el._anims=[]; el.classList.toggle('on',on); if(on) unitsOf(el).forEach((u,k)=>playUnit(u,k*.3,el._anims)); }
+ST.setCap=function(a){
+  const cap=this.cap, nm=cap.querySelector('.cnm'), cs=cap.querySelector('.cs');
+  if(a<1){ playLabel(cap,false); return; }
+  cap.classList.toggle('endl',a===6);
+  nm.style.display=a===6?'none':''; if(a<6){ nm.querySelector('.mono').textContent=this.TXT[a-1].n; nm.querySelector('b').textContent=this.TXT[a-1].name; }
+  cs._src=a===6?this.pend.textContent.trim():this.TXT[a-1].s; splitLines(cs);
+  cap.classList.remove('on'); playLabel(cap,true);
+};
+ST.setActive=function(a){
+  const prev=this.act; this.act=a;
+  this.pts.forEach((li,i)=>li.classList.toggle('past',this.lab[i+1]&&i+1!==a));
+  this.dots.forEach((d,i)=>d&&d.classList.toggle('cur',i===a));
+  this.pin.classList.toggle('away',a>=1);
+  if(a>=1&&a<=5){ this.ldr.classList.add('show'); if(this.ldrAnim)this.ldrAnim.cancel(); this.ldrAnim=this.ldr.firstChild.animate([{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)'}],{duration:800,easing:TAB_EASE,delay:120,fill:'backwards'}); }
+  else this.ldr.classList.remove('show');
+  if(isPhone()||prev!==a) this.setCap(a);
+};
+ST.update=function(p){
+  for(let i=1;i<=6;i++){ const want=p>=this.TRIG[i]-(this.lab[i]?.004:0); if(want!==this.lab[i]){ this.lab[i]=want; if(i<=5){ playLabel(this.pts[i-1],want); this.dots[i].classList.toggle('on',want); } else playLabel(this.pend,want); } }
+  let a=0; for(let i=6;i>=1;i--) if(this.lab[i]){a=i;break;}
+  if(a!==this.act) this.setActive(a);
+  const [tx,ty,s]=this.camAt(p);
+  this.cam.style.transform='translate('+tx.toFixed(2)+'px,'+ty.toFixed(2)+'px) scale('+s.toFixed(4)+')';
+  const pos=[]; this.ANC.forEach((an,i)=>{ if(!an)return; const X=tx+s*an[0]*this.iw, Y=ty+s*an[1]*this.ih; pos[i]=[X,Y]; const d=this.dots[i]; d.style.transform='translate('+X.toFixed(1)+'px,'+Y.toFixed(1)+'px)';
+    const hid=isPhone()?Y>this.slotTop-8:X<this.colR+14; if(hid!==d._hid){ d._hid=hid; d.classList.toggle('hid',hid); } });
+  if(a>=1&&a<=5){ const [X,Y]=pos[a]; let ex,ey;
+    if(isPhone()){ ex=clamp(X,48,this.W-48); ey=this.slotTop-14; } else { ex=this.colR+22; ey=this.pnY[a-1]; }
+    const dx=ex-X, dy=ey-Y, L=Math.hypot(dx,dy);
+    this.ldr.style.transform='translate('+X.toFixed(1)+'px,'+Y.toFixed(1)+'px) rotate('+Math.atan2(dy,dx).toFixed(4)+'rad) scaleX('+(L/100).toFixed(4)+')'; }
+};
+
+/* ---------- touch screens: each point locks (snap slot per point, y mandatory via two covers, glide back if a drag passed one) ---------- */
+const LOCK={on:false,slots:[],c1:null,c2:null,lastRest:0,gesture:false,touching:false,t:0};
+if(TOUCH){
+  document.body.style.position='relative';
+  const box=document.createElement('div'); box.setAttribute('aria-hidden','true'); box.style.cssText='position:absolute;left:0;top:0;width:1px;height:0;pointer-events:none;visibility:hidden';
+  const mk=(tag,cls)=>{const e=document.createElement(tag);e.className=cls;e.style.cssText='position:absolute;left:0;width:1px;scroll-snap-align:start;'+(cls==='snapp'?'height:1px;scroll-snap-stop:always':'');box.appendChild(e);return e;};
+  LOCK.c1=mk('div','snapc'); LOCK.c2=mk('div','snapc'); LOCK.slots=ST.PTS.map(()=>mk('i','snapp'));
+  document.body.prepend(box);
+  addEventListener('touchstart',()=>{LOCK.touching=true;LOCK.gesture=true;},{passive:true});
+  addEventListener('touchend',()=>{LOCK.touching=false;armRest();},{passive:true});
+  addEventListener('touchcancel',()=>{LOCK.touching=false;armRest();},{passive:true});
+}
+function lockLayout(){
+  if(!TOUCH)return; const P=ST.points, end=document.querySelector('footer').getBoundingClientRect().bottom+scrollY;
+  LOCK.slots.forEach((s,i)=>s.style.top=P[i]+'px');
+  LOCK.c1.style.top='0px'; LOCK.c1.style.height=(P[0]+innerHeight)+'px';
+  LOCK.c2.style.top=P[P.length-1]+'px'; LOCK.c2.style.height=Math.max(0,end-P[P.length-1])+'px';
+  if(!LOCK.on){ LOCK.on=true; html.style.scrollSnapType='y mandatory'; LOCK.lastRest=scrollY; }
+}
+function armRest(){ clearTimeout(LOCK.t); LOCK.t=setTimeout(onRest,170); }
+function onRest(){
+  if(!LOCK.on||LOCK.touching)return; const y=scrollY, from=LOCK.lastRest;
+  if(LOCK.gesture){ LOCK.gesture=false; const P=ST.points;
+    const passed=y>from?P.filter(q=>q>from+3&&q<y-3):P.filter(q=>q<from-3&&q>y+3);
+    if(passed.length){ const tgt=y>from?passed[0]:passed[passed.length-1]; LOCK.lastRest=tgt; scrollTo({top:tgt,behavior:'smooth'}); return; } }
+  LOCK.lastRest=y;
+}
+
+/* ============ REVIEWS: swipe deck (round 3) ============
+   One whole card in front, the rest stacked behind it (2D translateY + scale, top-anchored). Swipe or drag the front card (pointer events, 1:1 under the finger),
+   or tap the arrows / arrow keys: the front card tucks to the back, the next one rises, its words stack in and its five stars fill. FLIP-style: the resting
+   transform is set as style, the move is a WAAPI animation from the old value, so nothing is driven per frame except the drag itself. */
+const RV={deck:document.getElementById('deck'),cards:[...document.querySelectorAll('#deck .tc')],n:0,order:[],busy:0,drag:null,W:600};
+RV.n=RV.cards.length; RV.order=RV.cards.map((_,i)=>i);
+RV.cards.forEach(el=>{ el._st=[]; el._anims=[]; el._t=''; el._o=1; el._tx=el.querySelector('.tx'); });
+const rc=document.getElementById('rc'), rprev=document.querySelector('.rprev'), rnext=document.querySelector('.rnext');
+const slotT=k=>{ const d=Math.min(k,2); return 'translateY('+(-14*d)+'px) scale('+(1-.04*d).toFixed(3)+')'; };
+function rvSet(el,t,o){ el._t=t; el._o=o; el.style.transform=t; el.style.opacity=o===1?'':o; }
+function rvMove(el,t,o,dur,delay=0,ease=TAB_EASE){ const f={transform:el._t||t,opacity:el._o}; rvSet(el,t,o); el.animate([f,{transform:t,opacity:o}],{duration:dur,delay,easing:ease,fill:'backwards'}); }
+function rvFlags(){ RV.order.forEach((ci,k)=>{ const el=RV.cards[ci], top=k===0; el.style.zIndex=RV.n-k; el.classList.toggle('top',top); el.setAttribute('aria-hidden',top?'false':'true'); });
+  rc.textContent=String(RV.order[0]+1).padStart(2,'0')+' / '+String(RV.n).padStart(2,'0'); }
+function rvPlace(){ RV.order.forEach((ci,k)=>rvSet(RV.cards[ci],slotT(k),k<=2?1:0)); rvFlags(); }
+function lightStars(card,delay=0){ unlightStars(card); card.classList.add('lit'); card.querySelectorAll('.st i').forEach((s,k)=>{ card._st.push(s.animate([{opacity:.22,transform:'scale(.6)'},{opacity:1,transform:'scale(1)'}],{duration:SP_WORD.duration,easing:SP_WORD.easing,delay:delay*1000+k*110,fill:'backwards'})); }); }
+function unlightStars(card){ card._st.forEach(a=>a.cancel()); card._st=[]; card.classList.remove('lit'); }
+function playCard(card,base){ card._anims.forEach(a=>a.cancel()); card._anims=[]; card.classList.add('on'); unitsOf(card).forEach((u,k)=>playUnit(u,base+k*.2,card._anims,16)); lightStars(card,base+.15); }
+function resetCard(card){ card._anims.forEach(a=>a.cancel()); card._anims=[]; card.classList.remove('on'); unlightStars(card); }
+const rvGroupOn=()=>{ const g=groups.find(g=>g.fx==='rev'); return g&&g.on; };
+function rvShift(){ return Math.min(RV.W*(isPhone()?.2:.26),210); }
+/* dir: -1 = the card leaves to the left, +1 = to the right */
+function rvNext(dir=-1){
+  if(RV.busy) return; RV.busy=1; setTimeout(()=>RV.busy=0,420);
+  const out=RV.cards[RV.order[0]]; RV.order.push(RV.order.shift()); rvFlags(); out.style.zIndex=RV.n+1;
+  const side='translateX('+(dir*rvShift()).toFixed(1)+'px) rotate('+(dir*3)+'deg)';
+  const f={transform:out._t||slotT(0),opacity:1,easing:'cubic-bezier(.3,0,.35,1)'};
+  out.animate([f,{transform:side,opacity:1,offset:.38,easing:'cubic-bezier(.3,.1,.25,1)'},{transform:slotT(RV.n-1),opacity:RV.n-1<=2?1:0}],{duration:760,easing:'linear'});
+  setTimeout(()=>{ out.style.zIndex=1; },290);
+  rvSet(out,slotT(RV.n-1),RV.n-1<=2?1:0); setTimeout(()=>resetCard(out),300);
+  RV.order.forEach((ci,k)=>{ if(k<RV.n-1) rvMove(RV.cards[ci],slotT(k),k<=2?1:0,620,90); });
+  if(rvGroupOn()) playCard(RV.cards[RV.order[0]],.22);
+}
+function rvPrev(){
+  if(RV.busy) return; RV.busy=1; setTimeout(()=>RV.busy=0,420);
+  const cur=RV.cards[RV.order[0]]; resetCard(cur);
+  RV.order.unshift(RV.order.pop()); rvFlags();
+  const inn=RV.cards[RV.order[0]]; inn._t='translateX('+(-rvShift()).toFixed(1)+'px) rotate(-3deg)'; inn._o=0;
+  rvMove(inn,slotT(0),1,620,0);
+  RV.order.forEach((ci,k)=>{ if(k>0) rvMove(RV.cards[ci],slotT(k),k<=2?1:0,620,40); });
+  if(rvGroupOn()) playCard(inn,.2);
+}
+function rvMeasure(){ RV.W=RV.deck.clientWidth; }
+RV.deck.addEventListener('pointerdown',e=>{ if(e.button!==0||RV.busy)return; RV.drag={id:e.pointerId,x0:e.clientX,y0:e.clientY,moved:false,dx:0,s:[[performance.now(),e.clientX]]}; });
+RV.deck.addEventListener('pointermove',e=>{ const d=RV.drag; if(!d||e.pointerId!==d.id)return; const dx=e.clientX-d.x0, dy=e.clientY-d.y0;
+  if(!d.moved){ if(Math.abs(dx)>6&&Math.abs(dx)>Math.abs(dy)){ d.moved=true; try{RV.deck.setPointerCapture(d.id);}catch(_){} RV.deck.classList.add('drag'); } else { if(Math.abs(dy)>10) RV.drag=null; return; } }
+  d.dx=dx; d.s.push([performance.now(),e.clientX]); if(d.s.length>5)d.s.shift();
+  const top=RV.cards[RV.order[0]]; rvSet(top,'translateX('+dx.toFixed(1)+'px) rotate('+(dx*.012).toFixed(3)+'deg)',1);
+  const fo=clamp(1-(Math.abs(dx)-8)/(RV.W*.16)).toFixed(3); top._tx.style.opacity=fo; top.querySelector('.pc').style.opacity=fo; });  /* words fade as the card leaves, so no word is ever cut at the screen edge */
+function rvEnd(e){ const d=RV.drag; if(!d||e.pointerId!==d.id)return; RV.drag=null; RV.deck.classList.remove('drag'); if(!d.moved)return;
+  const tc=RV.cards[RV.order[0]]; tc._tx.style.opacity=''; tc.querySelector('.pc').style.opacity='';
+  const a=d.s[0], b=d.s[d.s.length-1], dt=b[0]-a[0], v=dt>0&&performance.now()-b[0]<100?(b[1]-a[1])/dt:0;
+  if(e.type==='pointerup'&&(Math.abs(d.dx)>RV.W*.2||(Math.abs(v)>.5&&Math.abs(d.dx)>36))) rvNext(d.dx<0?-1:1);
+  else rvMove(RV.cards[RV.order[0]],slotT(0),1,480); }
+RV.deck.addEventListener('pointerup',rvEnd); RV.deck.addEventListener('pointercancel',rvEnd);
+RV.deck.addEventListener('dragstart',e=>e.preventDefault());
+RV.deck.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){e.preventDefault();rvNext(-1);} else if(e.key==='ArrowLeft'){e.preventDefault();rvPrev();} });
+rprev.addEventListener('click',rvPrev); rnext.addEventListener('click',()=>rvNext(-1));
+rvPlace();
+document.querySelector('.rvw').dataset.fx='rev';
+
+/* ---------- backdrop photos: a slow 1.05 -> 1 settle when they arrive (once, transform only) ---------- */
+onView([...document.querySelectorAll('.bp img')],im=>im.animate([{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:2600,easing:SETTLE,fill:'backwards'}),.2);
+
+/* ---------- FAQ accordion (grid rows 0fr -> 1fr) ---------- */
+document.querySelectorAll('.qa').forEach(q=>{const b=q.querySelector('button');
+  b.addEventListener('click',()=>{const o=!q.classList.contains('open');q.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});});
+(()=>{const q=document.querySelector('.qa');q.classList.add('open');q.querySelector('button').setAttribute('aria-expanded','true');})();
+
+/* ---------- footer: the giant wordmark rises letter by letter, once ---------- */
+const fword=document.getElementById('fword');
+onView([fword.parentElement],()=>{ fword.classList.add('on'); fword.querySelectorAll('.lt').forEach((l,k)=>{ l.animate([{transform:'translateY(45%)'},{transform:'translateY(0)'}],{duration:SP_HERO.duration,easing:SP_HERO.easing,delay:k*60,fill:'backwards'}); l.animate([{opacity:0},{opacity:1}],{duration:800,easing:FADE,delay:k*60,fill:'backwards'}); }); },.35);
+
+/* ---------- hero: paced push-in (1.0 -> 1.12) + slight 2D drift + Lateral's 0.1x parallax, on the hero's own run ---------- */
+const HE={H:1,p:-1,sp:1,
+  measure(){ this.H=heroSec.offsetHeight; this.sp=this.H/vh; },
+  raw(y){ return clamp(y/this.H); }, live(y){ return y<this.H+vh*.2; },
+  update(p){ const s=1+.12*p, dx=-.022*p*innerWidth, dy=p*this.H*.1; heroPar.style.transform='translate('+dx.toFixed(2)+'px,'+dy.toFixed(2)+'px) scale('+s.toFixed(4)+')'; } };
+
+/* ============ the page's one scroll scheduler (native scroll, paced stages) ============ */
+const STAGES=[HE,ST,WK];
+let queued=false, lastTs=0, ready=false;
+function kick(){ if(!queued){ queued=true; requestAnimationFrame(run); } }
+function run(ts){
+  queued=false; if(!ready)return;
+  const dt=lastTs?Math.min(.05,(ts-lastTs)/1000):1/60; let busy=false; const y=scrollY;
+  for(const m of STAGES){ let p=m.raw(y);
+    if(m.live(y)&&PACE.on){ const tgt=p; p=PACE.step(m,tgt,dt,m.sp); if(p!==tgt)busy=true; } else PACE.jump(m,p);
+    if(p!==m.p){ m.p=p; m.update(p); } }
+  headerUpdate(); spy(); groupsUpdate(y);
+  lastTs=busy?ts:0; if(busy) kick();
+}
+addEventListener('scroll',()=>{ kick(); if(LOCK.on) armRest(); },{passive:true});
+
+/* ---------- layout: split lines once fonts are in, measure once (resize / fonts / content height), then play ---------- */
+const allUnits=()=>[...document.querySelectorAll('[data-u]')];
+let lastW=innerWidth;
+function measureAll(){ vh=innerHeight; measureGroups(); HE.measure(); ST.measure(); WK.measure(); rvMeasure(); lockLayout(); HE.p=WK.p=-1; kick(); }
+function init(){
+  if(ready)return;
+  prepUnits(allUnits(),false); buildGroups(); measureAll(); html.classList.add('rvready'); ready=true; kick();
+}
+Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(r=>setTimeout(r,900))]).then(init);
+if(document.fonts) document.fonts.ready.then(()=>{ if(ready){ prepUnits(allUnits(),true); measureAll(); } });
+addEventListener('resize',()=>{ if(!ready)return; if(innerWidth!==lastW){ lastW=innerWidth; prepUnits(allUnits(),true); if(ST.act>=1)ST.setCap(ST.act); } measureAll(); });
+addEventListener('load',()=>{ if(ready) measureAll(); });
+let roT=0; new ResizeObserver(()=>{ if(!ready)return; cancelAnimationFrame(roT); roT=requestAnimationFrame(measureAll); }).observe(document.body);
+window.__qa={ST,RV,HE,WK,groups:()=>groups,LOCK,rvNext,rvPrev};
+</script>
+</body>
+</html>
